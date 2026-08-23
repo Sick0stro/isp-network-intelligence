@@ -1,0 +1,7 @@
+GeoLite2*
+*.mmdb
+*.tar.gz
+__pycache__/
+.env
+*.pdf
+*.blend

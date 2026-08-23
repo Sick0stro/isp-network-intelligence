@@ -1,0 +1,1193 @@
+domain,hop_number,hostname,ip_address,latency_1,latency_2,latency_3,average_latency,timeout
+csc.gov.ly,1,,172.20.10.1,20 ms,15 ms,15 ms,16.67 ms,No
+csc.gov.ly,2,,,*,*,*,,Yes
+csc.gov.ly,3,,10.202.61.13,65 ms,38 ms,30 ms,44.33 ms,No
+csc.gov.ly,4,,10.202.63.2,58 ms,50 ms,52 ms,53.33 ms,No
+csc.gov.ly,5,,156.38.32.26,78 ms,43 ms,52 ms,57.67 ms,No
+csc.gov.ly,6,,10.202.126.17,84 ms,90 ms,103 ms,92.33 ms,No
+csc.gov.ly,7,,197.215.130.132,101 ms,76 ms,50 ms,75.67 ms,No
+csc.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,116 ms,49 ms,54 ms,73.00 ms,No
+csc.gov.ly,9,,62.75.27.198,137 ms,163 ms,155 ms,151.67 ms,No
+csc.gov.ly,10,oteglobe-gw.hetzner.com,213.133.113.37,133 ms,148 ms,153 ms,144.67 ms,No
+csc.gov.ly,11,core1.fra.hetzner.com,213.239.224.173,98 ms,159 ms,84 ms,113.67 ms,No
+csc.gov.ly,12,core21.fsn1.hetzner.com,213.239.224.105,123 ms,159 ms,154 ms,145.33 ms,No
+csc.gov.ly,13,spine15.cloud2.fsn1.hetzner.com,213.239.227.193,*,*,3579 ms,3579.00 ms,Yes
+csc.gov.ly,14,spine5.cloud2.fsn1.hetzner.com,213.239.239.78,152 ms,160 ms,159 ms,157.00 ms,No
+csc.gov.ly,15,,,*,*,*,,Yes
+csc.gov.ly,16,24632.your-cloud.host,49.12.28.231,178 ms,79 ms,74 ms,110.33 ms,No
+csc.gov.ly,17,gnu.server.ly,157.90.151.67,93 ms,79 ms,79 ms,83.67 ms,No
+lgm.gov.ly,1,,172.20.10.1,5 ms,1 ms,2 ms,2.67 ms,No
+lgm.gov.ly,2,,,*,*,*,,Yes
+lgm.gov.ly,3,,10.202.61.9,31 ms,29 ms,57 ms,39.00 ms,No
+lgm.gov.ly,4,,10.202.63.0,38 ms,28 ms,14 ms,26.67 ms,No
+lgm.gov.ly,5,,156.38.32.26,62 ms,67 ms,21 ms,50.00 ms,No
+lgm.gov.ly,6,,10.202.126.17,64 ms,47 ms,58 ms,56.33 ms,No
+lgm.gov.ly,7,,156.38.63.195,88 ms,78 ms,92 ms,86.00 ms,No
+lgm.gov.ly,8,,10.202.55.40,97 ms,63 ms,65 ms,75.00 ms,No
+lgm.gov.ly,9,,10.240.1.0,108 ms,79 ms,68 ms,85.00 ms,No
+lgm.gov.ly,10,,156.38.63.30,128 ms,73 ms,65 ms,88.67 ms,No
+lgm.gov.ly,11,,156.38.63.1,91 ms,69 ms,67 ms,75.67 ms,No
+lgm.gov.ly,12,,156.38.61.134,149 ms,74 ms,85 ms,102.67 ms,No
+lgm.gov.ly,13,,100.127.254.1,101 ms,70 ms,74 ms,81.67 ms,No
+lgm.gov.ly,14,,,*,*,*,,Yes
+lgm.gov.ly,15,,,*,*,*,,Yes
+lgm.gov.ly,16,,,*,*,*,,Yes
+lgm.gov.ly,17,,,*,*,*,,Yes
+lgm.gov.ly,18,,,*,*,*,,Yes
+lgm.gov.ly,19,,,*,*,*,,Yes
+lgm.gov.ly,20,,,*,*,*,,Yes
+lgm.gov.ly,21,,,*,*,*,,Yes
+lgm.gov.ly,22,,,*,*,*,,Yes
+lgm.gov.ly,23,,,*,*,*,,Yes
+lgm.gov.ly,24,,,*,*,*,,Yes
+lgm.gov.ly,25,,,*,*,*,,Yes
+lgm.gov.ly,26,,,*,*,*,,Yes
+lgm.gov.ly,27,,,*,*,*,,Yes
+lgm.gov.ly,28,,,*,*,*,,Yes
+lgm.gov.ly,29,,,*,*,*,,Yes
+lgm.gov.ly,30,,,*,*,*,,Yes
+cbl.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+cbl.gov.ly,2,,,*,*,*,,Yes
+cbl.gov.ly,3,,10.202.61.13,46 ms,16 ms,20 ms,27.33 ms,No
+cbl.gov.ly,4,,10.202.63.2,29 ms,72 ms,18 ms,39.67 ms,No
+cbl.gov.ly,5,,156.38.32.26,40 ms,16 ms,17 ms,24.33 ms,No
+cbl.gov.ly,6,,10.202.126.17,38 ms,23 ms,16 ms,25.67 ms,No
+cbl.gov.ly,7,,197.215.130.132,61 ms,28 ms,26 ms,38.33 ms,No
+cbl.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,62 ms,29 ms,33 ms,41.33 ms,No
+cbl.gov.ly,9,,172.68.60.2,53 ms,41 ms,124 ms,72.67 ms,No
+cbl.gov.ly,10,,104.18.22.187,73 ms,88 ms,74 ms,78.33 ms,No
+ejraat.gov.ly,1,,172.20.10.1,3 ms,2 ms,2 ms,2.33 ms,No
+ejraat.gov.ly,2,,,*,*,*,,Yes
+ejraat.gov.ly,3,,10.202.61.13,60 ms,41 ms,39 ms,46.67 ms,No
+ejraat.gov.ly,4,,10.202.63.2,31 ms,31 ms,27 ms,29.67 ms,No
+ejraat.gov.ly,5,,156.38.32.26,45 ms,21 ms,18 ms,28.00 ms,No
+ejraat.gov.ly,6,,10.202.126.17,31 ms,25 ms,21 ms,25.67 ms,No
+ejraat.gov.ly,7,,197.215.130.132,87 ms,30 ms,28 ms,48.33 ms,No
+ejraat.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,42 ms,33 ms,30 ms,35.00 ms,No
+ejraat.gov.ly,9,,62.75.27.206,101 ms,87 ms,99 ms,95.67 ms,No
+ejraat.gov.ly,10,oteglobe-gw.hetzner.com,213.133.113.37,135 ms,84 ms,159 ms,126.00 ms,No
+ejraat.gov.ly,11,core5.fra.hetzner.com,213.239.224.222,111 ms,73 ms,79 ms,87.67 ms,No
+ejraat.gov.ly,12,core23.fsn1.hetzner.com,213.239.224.73,114 ms,78 ms,81 ms,91.00 ms,No
+ejraat.gov.ly,13,ex9k1.dc12.fsn1.hetzner.com,213.239.254.98,98 ms,88 ms,92 ms,92.67 ms,No
+ejraat.gov.ly,14,,,*,*,*,,Yes
+ejraat.gov.ly,15,,,*,*,*,,Yes
+ejraat.gov.ly,16,,,*,*,*,,Yes
+ejraat.gov.ly,17,,,*,*,*,,Yes
+ejraat.gov.ly,18,,,*,*,*,,Yes
+ejraat.gov.ly,19,,,*,*,*,,Yes
+ejraat.gov.ly,20,,,*,*,*,,Yes
+ejraat.gov.ly,21,,,*,*,*,,Yes
+ejraat.gov.ly,22,,,*,*,*,,Yes
+ejraat.gov.ly,23,,,*,*,*,,Yes
+ejraat.gov.ly,24,,,*,*,*,,Yes
+ejraat.gov.ly,25,,,*,*,*,,Yes
+ejraat.gov.ly,26,,,*,*,*,,Yes
+ejraat.gov.ly,27,,,*,*,*,,Yes
+ejraat.gov.ly,28,,,*,*,*,,Yes
+ejraat.gov.ly,29,,,*,*,*,,Yes
+ejraat.gov.ly,30,,,*,*,*,,Yes
+moe.gov.ly,1,,172.20.10.1,25 ms,27 ms,21 ms,24.33 ms,No
+moe.gov.ly,2,,,*,*,*,,Yes
+moe.gov.ly,3,,10.202.61.13,84 ms,40 ms,49 ms,57.67 ms,No
+moe.gov.ly,4,,10.202.63.2,83 ms,43 ms,57 ms,61.00 ms,No
+moe.gov.ly,5,,156.38.32.26,85 ms,48 ms,46 ms,59.67 ms,No
+moe.gov.ly,6,,10.202.126.17,118 ms,126 ms,136 ms,126.67 ms,No
+moe.gov.ly,7,,197.215.130.132,67 ms,74 ms,129 ms,90.00 ms,No
+moe.gov.ly,8,,197.215.130.1,150 ms,146 ms,158 ms,151.33 ms,No
+moe.gov.ly,9,,197.215.137.2,181 ms,156 ms,147 ms,161.33 ms,No
+moe.gov.ly,10,,,*,*,*,,Yes
+moe.gov.ly,11,,,*,*,*,,Yes
+moe.gov.ly,12,,41.74.74.70,131 ms,159 ms,153 ms,147.67 ms,No
+moe.gov.ly,13,,41.74.74.71,139 ms,125 ms,83 ms,115.67 ms,No
+moe.gov.ly,14,,,*,*,*,,Yes
+moe.gov.ly,15,,,*,*,*,,Yes
+moe.gov.ly,16,,,*,*,*,,Yes
+moe.gov.ly,17,ls47.server.ly,102.213.181.3,160 ms,101 ms,135 ms,132.00 ms,No
+gnu.gov.ly,1,,172.20.10.1,26 ms,20 ms,24 ms,23.33 ms,No
+gnu.gov.ly,2,,,*,*,*,,Yes
+gnu.gov.ly,3,,10.202.61.13,55 ms,48 ms,61 ms,54.67 ms,No
+gnu.gov.ly,4,,10.202.63.2,95 ms,61 ms,78 ms,78.00 ms,No
+gnu.gov.ly,5,,156.38.32.26,47 ms,38 ms,49 ms,44.67 ms,No
+gnu.gov.ly,6,,10.202.126.17,75 ms,37 ms,65 ms,59.00 ms,No
+gnu.gov.ly,7,,197.215.130.132,75 ms,66 ms,59 ms,66.67 ms,No
+gnu.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,93 ms,61 ms,58 ms,70.67 ms,No
+gnu.gov.ly,9,,62.75.4.154,122 ms,131 ms,157 ms,136.67 ms,No
+gnu.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,151 ms,115 ms,131 ms,132.33 ms,No
+gnu.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,174 ms,158 ms,125 ms,152.33 ms,No
+gnu.gov.ly,12,be3500.ccr42.ams03.atlas.cogentco.com,154.54.60.25,140 ms,118 ms,150 ms,136.00 ms,No
+gnu.gov.ly,13,be4356.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.59.253,155 ms,157 ms,159 ms,157.00 ms,No
+gnu.gov.ly,14,,149.29.2.58,195 ms,157 ms,153 ms,168.33 ms,No
+gnu.gov.ly,15,cloudproxy10184.sucuri.net,192.124.249.184,225 ms,159 ms,154 ms,179.33 ms,No
+es.moi.gov.ly,1,,172.20.10.1,26 ms,19 ms,46 ms,30.33 ms,No
+es.moi.gov.ly,2,,,*,*,*,,Yes
+es.moi.gov.ly,3,,10.202.61.13,65 ms,60 ms,102 ms,75.67 ms,No
+es.moi.gov.ly,4,,10.202.63.2,85 ms,57 ms,59 ms,67.00 ms,No
+es.moi.gov.ly,5,,156.38.32.26,80 ms,69 ms,69 ms,72.67 ms,No
+es.moi.gov.ly,6,,10.202.126.17,69 ms,60 ms,53 ms,60.67 ms,No
+es.moi.gov.ly,7,,156.38.63.195,89 ms,60 ms,49 ms,66.00 ms,No
+es.moi.gov.ly,8,,10.202.55.38,121 ms,165 ms,154 ms,146.67 ms,No
+es.moi.gov.ly,9,,10.240.1.0,131 ms,75 ms,80 ms,95.33 ms,No
+es.moi.gov.ly,10,,156.38.63.30,141 ms,74 ms,81 ms,98.67 ms,No
+es.moi.gov.ly,11,,156.38.60.29,107 ms,98 ms,81 ms,95.33 ms,No
+es.moi.gov.ly,12,,100.127.255.2,143 ms,82 ms,79 ms,101.33 ms,No
+es.moi.gov.ly,13,,,*,*,*,,Yes
+es.moi.gov.ly,14,,,*,*,*,,Yes
+es.moi.gov.ly,15,,,*,*,*,,Yes
+es.moi.gov.ly,16,,,*,*,*,,Yes
+es.moi.gov.ly,17,,,*,*,*,,Yes
+es.moi.gov.ly,18,,,*,*,*,,Yes
+es.moi.gov.ly,19,,,*,*,*,,Yes
+es.moi.gov.ly,20,,,*,*,*,,Yes
+es.moi.gov.ly,21,,,*,*,*,,Yes
+es.moi.gov.ly,22,,,*,*,*,,Yes
+es.moi.gov.ly,23,,,*,*,*,,Yes
+es.moi.gov.ly,24,,,*,*,*,,Yes
+es.moi.gov.ly,25,,,*,*,*,,Yes
+es.moi.gov.ly,26,,,*,*,*,,Yes
+es.moi.gov.ly,27,,,*,*,*,,Yes
+es.moi.gov.ly,28,,,*,*,*,,Yes
+es.moi.gov.ly,29,,,*,*,*,,Yes
+es.moi.gov.ly,30,,,*,*,*,,Yes
+moi.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+moi.gov.ly,2,,,*,*,*,,Yes
+moi.gov.ly,3,,10.202.61.9,30 ms,28 ms,19 ms,25.67 ms,No
+moi.gov.ly,4,,10.202.63.0,38 ms,35 ms,18 ms,30.33 ms,No
+moi.gov.ly,5,,156.38.32.26,57 ms,24 ms,16 ms,32.33 ms,No
+moi.gov.ly,6,,10.202.126.17,21 ms,20 ms,19 ms,20.00 ms,No
+moi.gov.ly,7,,156.38.63.195,76 ms,51 ms,28 ms,51.67 ms,No
+moi.gov.ly,8,,10.202.55.40,92 ms,49 ms,58 ms,66.33 ms,No
+moi.gov.ly,9,,10.240.1.0,54 ms,42 ms,48 ms,48.00 ms,No
+moi.gov.ly,10,,156.38.63.30,40 ms,48 ms,55 ms,47.67 ms,No
+moi.gov.ly,11,,156.38.60.29,46 ms,57 ms,42 ms,48.33 ms,No
+moi.gov.ly,12,,100.127.255.2,47 ms,66 ms,41 ms,51.33 ms,No
+moi.gov.ly,13,,,*,*,*,,Yes
+moi.gov.ly,14,,,*,*,*,,Yes
+moi.gov.ly,15,,,*,*,*,,Yes
+moi.gov.ly,16,,,*,*,*,,Yes
+moi.gov.ly,17,,,*,*,*,,Yes
+moi.gov.ly,18,,,*,*,*,,Yes
+moi.gov.ly,19,,,*,*,*,,Yes
+moi.gov.ly,20,,,*,*,*,,Yes
+moi.gov.ly,21,,,*,*,*,,Yes
+moi.gov.ly,22,,,*,*,*,,Yes
+moi.gov.ly,23,,,*,*,*,,Yes
+moi.gov.ly,24,,,*,*,*,,Yes
+moi.gov.ly,25,,,*,*,*,,Yes
+moi.gov.ly,26,,,*,*,*,,Yes
+moi.gov.ly,27,,,*,*,*,,Yes
+moi.gov.ly,28,,,*,*,*,,Yes
+moi.gov.ly,29,,,*,*,*,,Yes
+moi.gov.ly,30,,,*,*,*,,Yes
+mof.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+mof.gov.ly,2,,,*,*,*,,Yes
+mof.gov.ly,3,,10.202.61.13,63 ms,20 ms,19 ms,34.00 ms,No
+mof.gov.ly,4,,10.202.63.2,46 ms,58 ms,20 ms,41.33 ms,No
+mof.gov.ly,5,,156.38.32.26,70 ms,35 ms,27 ms,44.00 ms,No
+mof.gov.ly,6,,10.202.126.17,63 ms,22 ms,23 ms,36.00 ms,No
+mof.gov.ly,7,,197.215.130.132,56 ms,41 ms,32 ms,43.00 ms,No
+mof.gov.ly,8,,197.215.130.1,116 ms,73 ms,53 ms,80.67 ms,No
+mof.gov.ly,9,,197.215.137.2,119 ms,74 ms,79 ms,90.67 ms,No
+mof.gov.ly,10,,,*,*,*,,Yes
+mof.gov.ly,11,,,*,*,*,,Yes
+mof.gov.ly,12,,41.74.74.70,136 ms,86 ms,73 ms,98.33 ms,No
+mof.gov.ly,13,,41.74.74.71,99 ms,73 ms,79 ms,83.67 ms,No
+mof.gov.ly,14,,,*,*,*,,Yes
+mof.gov.ly,15,,,*,*,*,,Yes
+mof.gov.ly,16,,,*,*,*,,Yes
+mof.gov.ly,17,ls47.server.ly,102.213.181.3,71 ms,79 ms,70 ms,73.33 ms,No
+www.gia.gov.ly,1,,172.20.10.1,9 ms,5 ms,3 ms,5.67 ms,No
+www.gia.gov.ly,2,,,*,*,*,,Yes
+www.gia.gov.ly,3,,10.202.61.13,74 ms,60 ms,70 ms,68.00 ms,No
+www.gia.gov.ly,4,,10.202.63.2,73 ms,27 ms,18 ms,39.33 ms,No
+www.gia.gov.ly,5,,156.38.32.26,83 ms,51 ms,31 ms,55.00 ms,No
+www.gia.gov.ly,6,,10.202.126.17,84 ms,59 ms,37 ms,60.00 ms,No
+www.gia.gov.ly,7,,197.215.130.132,83 ms,50 ms,59 ms,64.00 ms,No
+www.gia.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,76 ms,54 ms,54 ms,61.33 ms,No
+www.gia.gov.ly,9,,62.75.4.154,150 ms,159 ms,81 ms,130.00 ms,No
+www.gia.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,217 ms,164 ms,152 ms,177.67 ms,No
+www.gia.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,*,131 ms,*,131.00 ms,Yes
+www.gia.gov.ly,12,be3500.ccr42.ams03.atlas.cogentco.com,154.54.60.25,216 ms,159 ms,153 ms,176.00 ms,No
+www.gia.gov.ly,13,be4356.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.59.253,188 ms,153 ms,159 ms,166.67 ms,No
+www.gia.gov.ly,14,,149.29.2.58,190 ms,153 ms,165 ms,169.33 ms,No
+www.gia.gov.ly,15,cloudproxy10080.sucuri.net,192.124.249.80,206 ms,148 ms,153 ms,169.00 ms,No
+nec.gov.ly,1,,172.20.10.1,28 ms,22 ms,26 ms,25.33 ms,No
+nec.gov.ly,2,,,*,*,*,,Yes
+nec.gov.ly,3,,10.202.61.9,82 ms,70 ms,52 ms,68.00 ms,No
+nec.gov.ly,4,,10.202.63.0,20 ms,31 ms,20 ms,23.67 ms,No
+nec.gov.ly,5,,156.38.32.26,63 ms,21 ms,35 ms,39.67 ms,No
+nec.gov.ly,6,,10.202.126.17,65 ms,25 ms,45 ms,45.00 ms,No
+nec.gov.ly,7,,156.38.63.193,86 ms,82 ms,89 ms,85.67 ms,No
+nec.gov.ly,8,,10.202.55.42,84 ms,107 ms,75 ms,88.67 ms,No
+nec.gov.ly,9,,10.240.1.2,94 ms,45 ms,50 ms,63.00 ms,No
+nec.gov.ly,10,,156.38.63.30,71 ms,46 ms,43 ms,53.33 ms,No
+nec.gov.ly,11,,156.38.60.29,86 ms,78 ms,49 ms,71.00 ms,No
+nec.gov.ly,12,,100.127.255.2,41 ms,45 ms,66 ms,50.67 ms,No
+nec.gov.ly,13,,,*,*,*,,Yes
+nec.gov.ly,14,,,*,*,*,,Yes
+nec.gov.ly,15,,,*,*,*,,Yes
+nec.gov.ly,16,,,*,*,*,,Yes
+nec.gov.ly,17,,,*,*,*,,Yes
+nec.gov.ly,18,,,*,*,*,,Yes
+nec.gov.ly,19,,,*,*,*,,Yes
+nec.gov.ly,20,,,*,*,*,,Yes
+nec.gov.ly,21,,,*,*,*,,Yes
+nec.gov.ly,22,,,*,*,*,,Yes
+nec.gov.ly,23,,,*,*,*,,Yes
+nec.gov.ly,24,,,*,*,*,,Yes
+nec.gov.ly,25,,,*,*,*,,Yes
+nec.gov.ly,26,,,*,*,*,,Yes
+nec.gov.ly,27,,,*,*,*,,Yes
+nec.gov.ly,28,,,*,*,*,,Yes
+nec.gov.ly,29,,,*,*,*,,Yes
+nec.gov.ly,30,,,*,*,*,,Yes
+www.nid.gov.ly,1,,172.20.10.1,30 ms,61 ms,32 ms,41.00 ms,No
+www.nid.gov.ly,2,,,*,*,*,,Yes
+www.nid.gov.ly,3,,10.202.61.9,63 ms,40 ms,40 ms,47.67 ms,No
+www.nid.gov.ly,4,,10.202.63.0,94 ms,51 ms,45 ms,63.33 ms,No
+www.nid.gov.ly,5,,156.38.32.26,45 ms,74 ms,29 ms,49.33 ms,No
+www.nid.gov.ly,6,,10.202.126.17,71 ms,28 ms,19 ms,39.33 ms,No
+www.nid.gov.ly,7,,197.215.130.132,65 ms,50 ms,68 ms,61.00 ms,No
+www.nid.gov.ly,8,,197.215.130.1,186 ms,153 ms,80 ms,139.67 ms,No
+www.nid.gov.ly,9,,197.215.136.4,174 ms,82 ms,157 ms,137.67 ms,No
+www.nid.gov.ly,10,,,*,*,*,,Yes
+www.nid.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,146 ms,88 ms,150 ms,128.00 ms,No
+www.nid.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,179 ms,74 ms,115 ms,122.67 ms,No
+www.nid.gov.ly,13,vweb7.lttnet.net,62.240.36.36,152 ms,162 ms,152 ms,155.33 ms,No
+evisa.gov.ly,1,,172.20.10.1,7 ms,3 ms,3 ms,4.33 ms,No
+evisa.gov.ly,2,,,*,*,*,,Yes
+evisa.gov.ly,3,,10.202.61.13,43 ms,29 ms,30 ms,34.00 ms,No
+evisa.gov.ly,4,,10.202.63.2,47 ms,42 ms,27 ms,38.67 ms,No
+evisa.gov.ly,5,,156.38.32.26,73 ms,24 ms,63 ms,53.33 ms,No
+evisa.gov.ly,6,,10.202.126.17,117 ms,24 ms,16 ms,52.33 ms,No
+evisa.gov.ly,7,,156.38.63.193,62 ms,39 ms,61 ms,54.00 ms,No
+evisa.gov.ly,8,,10.202.55.36,177 ms,154 ms,158 ms,163.00 ms,No
+evisa.gov.ly,9,,10.240.1.0,139 ms,73 ms,79 ms,97.00 ms,No
+evisa.gov.ly,10,,156.38.63.30,112 ms,69 ms,79 ms,86.67 ms,No
+evisa.gov.ly,11,,156.38.60.29,120 ms,87 ms,68 ms,91.67 ms,No
+evisa.gov.ly,12,,100.127.255.2,117 ms,73 ms,79 ms,89.67 ms,No
+evisa.gov.ly,13,,156.38.58.61,184 ms,72 ms,81 ms,112.33 ms,No
+labour.gov.ly,1,,172.20.10.1,32 ms,33 ms,30 ms,31.67 ms,No
+labour.gov.ly,2,,,*,*,*,,Yes
+labour.gov.ly,3,,10.202.61.9,59 ms,67 ms,48 ms,58.00 ms,No
+labour.gov.ly,4,,10.202.63.0,85 ms,*,118 ms,101.50 ms,Yes
+labour.gov.ly,5,,156.38.32.26,129 ms,60 ms,59 ms,82.67 ms,No
+labour.gov.ly,6,,10.202.126.17,46 ms,28 ms,31 ms,35.00 ms,No
+labour.gov.ly,7,,197.215.130.132,131 ms,73 ms,79 ms,94.33 ms,No
+labour.gov.ly,8,,197.215.130.1,159 ms,153 ms,137 ms,149.67 ms,No
+labour.gov.ly,9,,197.215.136.4,185 ms,78 ms,159 ms,140.67 ms,No
+labour.gov.ly,10,,,*,*,*,,Yes
+labour.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,116 ms,158 ms,155 ms,143.00 ms,No
+labour.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,97 ms,164 ms,153 ms,138.00 ms,No
+labour.gov.ly,13,vweb7.lttnet.net,62.240.36.36,186 ms,57 ms,101 ms,114.67 ms,No
+www.cim.gov.ly,1,,172.20.10.1,4 ms,4 ms,2 ms,3.33 ms,No
+www.cim.gov.ly,2,,,*,*,*,,Yes
+www.cim.gov.ly,3,,10.202.61.9,57 ms,31 ms,44 ms,44.00 ms,No
+www.cim.gov.ly,4,,10.202.63.0,61 ms,43 ms,44 ms,49.33 ms,No
+www.cim.gov.ly,5,,156.38.32.26,61 ms,19 ms,30 ms,36.67 ms,No
+www.cim.gov.ly,6,,10.202.126.17,106 ms,54 ms,62 ms,74.00 ms,No
+www.cim.gov.ly,7,,197.215.130.132,163 ms,73 ms,79 ms,105.00 ms,No
+www.cim.gov.ly,8,,197.215.130.1,112 ms,81 ms,72 ms,88.33 ms,No
+www.cim.gov.ly,9,,197.215.137.2,87 ms,53 ms,75 ms,71.67 ms,No
+www.cim.gov.ly,10,,197.215.149.235,155 ms,159 ms,84 ms,132.67 ms,No
+www.cim.gov.ly,11,,,*,*,*,,Yes
+www.cim.gov.ly,12,,,*,*,*,,Yes
+www.cim.gov.ly,13,,,*,*,*,,Yes
+www.cim.gov.ly,14,,,*,*,*,,Yes
+www.cim.gov.ly,15,,,*,*,*,,Yes
+www.cim.gov.ly,16,,,*,*,*,,Yes
+www.cim.gov.ly,17,,,*,*,*,,Yes
+www.cim.gov.ly,18,,,*,*,*,,Yes
+www.cim.gov.ly,19,,,*,*,*,,Yes
+www.cim.gov.ly,20,,,*,*,*,,Yes
+www.cim.gov.ly,21,,,*,*,*,,Yes
+www.cim.gov.ly,22,,,*,*,*,,Yes
+www.cim.gov.ly,23,,,*,*,*,,Yes
+www.cim.gov.ly,24,,,*,*,*,,Yes
+www.cim.gov.ly,25,,,*,*,*,,Yes
+www.cim.gov.ly,26,,,*,*,*,,Yes
+www.cim.gov.ly,27,,,*,*,*,,Yes
+www.cim.gov.ly,28,,,*,*,*,,Yes
+www.cim.gov.ly,29,,,*,*,*,,Yes
+www.cim.gov.ly,30,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,1,,172.20.10.1,33 ms,33 ms,30 ms,32.00 ms,No
+hajjaj.hajj.gov.ly,2,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,3,,10.202.61.13,89 ms,40 ms,39 ms,56.00 ms,No
+hajjaj.hajj.gov.ly,4,,10.202.63.2,25 ms,39 ms,40 ms,34.67 ms,No
+hajjaj.hajj.gov.ly,5,,156.38.32.26,51 ms,38 ms,67 ms,52.00 ms,No
+hajjaj.hajj.gov.ly,6,,10.202.126.17,58 ms,44 ms,24 ms,42.00 ms,No
+hajjaj.hajj.gov.ly,7,,156.38.63.195,101 ms,79 ms,79 ms,86.33 ms,No
+hajjaj.hajj.gov.ly,8,,10.202.55.42,120 ms,71 ms,78 ms,89.67 ms,No
+hajjaj.hajj.gov.ly,9,,10.240.1.0,122 ms,74 ms,78 ms,91.33 ms,No
+hajjaj.hajj.gov.ly,10,,156.38.63.30,264 ms,92 ms,65 ms,140.33 ms,No
+hajjaj.hajj.gov.ly,11,,156.38.60.29,76 ms,84 ms,74 ms,78.00 ms,No
+hajjaj.hajj.gov.ly,12,,100.127.255.2,120 ms,44 ms,42 ms,68.67 ms,No
+hajjaj.hajj.gov.ly,13,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,14,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,15,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,16,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,17,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,18,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,19,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,20,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,21,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,22,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,23,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,24,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,25,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,26,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,27,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,28,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,29,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,30,,,*,*,*,,Yes
+fiu.gov.ly,1,,172.20.10.1,3 ms,1 ms,1 ms,1.67 ms,No
+fiu.gov.ly,2,,,*,*,*,,Yes
+fiu.gov.ly,3,,10.202.61.9,60 ms,77 ms,23 ms,53.33 ms,No
+fiu.gov.ly,4,,10.202.63.0,56 ms,24 ms,24 ms,34.67 ms,No
+fiu.gov.ly,5,,156.38.32.26,38 ms,17 ms,20 ms,25.00 ms,No
+fiu.gov.ly,6,,10.202.126.17,164 ms,24 ms,25 ms,71.00 ms,No
+fiu.gov.ly,7,,197.215.130.132,24 ms,33 ms,36 ms,31.00 ms,No
+fiu.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,59 ms,88 ms,43 ms,63.33 ms,No
+fiu.gov.ly,9,,172.68.60.2,65 ms,51 ms,35 ms,50.33 ms,No
+fiu.gov.ly,10,,104.26.8.204,40 ms,36 ms,44 ms,40.00 ms,No
+portal.audit.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+portal.audit.gov.ly,2,,,*,*,*,,Yes
+portal.audit.gov.ly,3,,10.202.61.13,54 ms,31 ms,28 ms,37.67 ms,No
+portal.audit.gov.ly,4,,10.202.63.2,59 ms,23 ms,21 ms,34.33 ms,No
+portal.audit.gov.ly,5,,156.38.32.26,18 ms,19 ms,16 ms,17.67 ms,No
+portal.audit.gov.ly,6,,10.202.126.17,44 ms,14 ms,19 ms,25.67 ms,No
+portal.audit.gov.ly,7,,197.215.130.132,62 ms,31 ms,25 ms,39.33 ms,No
+portal.audit.gov.ly,8,,197.215.130.1,130 ms,84 ms,74 ms,96.00 ms,No
+portal.audit.gov.ly,9,,197.215.137.2,80 ms,75 ms,82 ms,79.00 ms,No
+portal.audit.gov.ly,10,,,*,*,*,,Yes
+portal.audit.gov.ly,11,,,*,*,*,,Yes
+portal.audit.gov.ly,12,,41.74.74.70,93 ms,101 ms,73 ms,89.00 ms,No
+portal.audit.gov.ly,13,,41.74.74.71,178 ms,152 ms,158 ms,162.67 ms,No
+portal.audit.gov.ly,14,,,*,*,*,,Yes
+portal.audit.gov.ly,15,,,*,*,*,,Yes
+portal.audit.gov.ly,16,,,*,*,*,,Yes
+portal.audit.gov.ly,17,102.213.183.95.your-server.ly,102.213.183.95,114 ms,159 ms,78 ms,117.00 ms,No
+foreign.gov.ly,1,,172.20.10.1,22 ms,26 ms,22 ms,23.33 ms,No
+foreign.gov.ly,2,,,*,*,*,,Yes
+foreign.gov.ly,3,,10.202.61.9,78 ms,60 ms,59 ms,65.67 ms,No
+foreign.gov.ly,4,,10.202.63.0,119 ms,49 ms,64 ms,77.33 ms,No
+foreign.gov.ly,5,,156.38.32.26,80 ms,45 ms,60 ms,61.67 ms,No
+foreign.gov.ly,6,,10.202.126.17,90 ms,48 ms,47 ms,61.67 ms,No
+foreign.gov.ly,7,,197.215.130.132,82 ms,62 ms,58 ms,67.33 ms,No
+foreign.gov.ly,8,,197.215.130.1,96 ms,160 ms,156 ms,137.33 ms,No
+foreign.gov.ly,9,,197.215.136.4,187 ms,159 ms,154 ms,166.67 ms,No
+foreign.gov.ly,10,,,*,*,*,,Yes
+foreign.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,135 ms,86 ms,68 ms,96.33 ms,No
+foreign.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,97 ms,81 ms,71 ms,83.00 ms,No
+foreign.gov.ly,13,foreign.gov.ly,62.240.36.52,118 ms,*,111 ms,114.50 ms,Yes
+cms.pm.gov.ly,1,,172.20.10.1,35 ms,19 ms,22 ms,25.33 ms,No
+cms.pm.gov.ly,2,,,*,*,*,,Yes
+cms.pm.gov.ly,3,,10.202.61.13,58 ms,60 ms,40 ms,52.67 ms,No
+cms.pm.gov.ly,4,,10.202.63.2,84 ms,41 ms,49 ms,58.00 ms,No
+cms.pm.gov.ly,5,,156.38.32.26,56 ms,49 ms,60 ms,55.00 ms,No
+cms.pm.gov.ly,6,,10.202.126.17,56 ms,42 ms,44 ms,47.33 ms,No
+cms.pm.gov.ly,7,,197.215.130.132,82 ms,47 ms,50 ms,59.67 ms,No
+cms.pm.gov.ly,8,,197.215.130.1,149 ms,73 ms,79 ms,100.33 ms,No
+cms.pm.gov.ly,9,,197.215.136.4,106 ms,138 ms,79 ms,107.67 ms,No
+cms.pm.gov.ly,10,,,*,*,*,,Yes
+cms.pm.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,62 ms,69 ms,82 ms,71.00 ms,No
+cms.pm.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,71 ms,79 ms,97 ms,82.33 ms,No
+cms.pm.gov.ly,13,pm.gov.ly,62.240.36.37,163 ms,160 ms,83 ms,135.33 ms,No
+ogm.gov.ly,1,,172.20.10.1,13 ms,20 ms,21 ms,18.00 ms,No
+ogm.gov.ly,2,,,*,*,*,,Yes
+ogm.gov.ly,3,,10.202.61.13,50 ms,40 ms,38 ms,42.67 ms,No
+ogm.gov.ly,4,,10.202.63.2,69 ms,50 ms,52 ms,57.00 ms,No
+ogm.gov.ly,5,,156.38.32.26,53 ms,51 ms,48 ms,50.67 ms,No
+ogm.gov.ly,6,,10.202.126.17,90 ms,44 ms,51 ms,61.67 ms,No
+ogm.gov.ly,7,,197.215.130.132,73 ms,68 ms,49 ms,63.33 ms,No
+ogm.gov.ly,8,,197.215.130.1,148 ms,73 ms,79 ms,100.00 ms,No
+ogm.gov.ly,9,,197.215.136.4,176 ms,87 ms,79 ms,114.00 ms,No
+ogm.gov.ly,10,,,*,*,*,,Yes
+ogm.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,90 ms,70 ms,116 ms,92.00 ms,No
+ogm.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,69 ms,78 ms,78 ms,75.00 ms,No
+ogm.gov.ly,13,vweb10.lttnet.net,62.240.36.45,120 ms,76 ms,76 ms,90.67 ms,No
+supremecourt.gov.ly,1,,172.20.10.1,23 ms,27 ms,22 ms,24.00 ms,No
+supremecourt.gov.ly,2,,,*,*,*,,Yes
+supremecourt.gov.ly,3,,10.202.61.13,74 ms,29 ms,49 ms,50.67 ms,No
+supremecourt.gov.ly,4,,10.202.63.2,66 ms,52 ms,79 ms,65.67 ms,No
+supremecourt.gov.ly,5,,156.38.32.26,49 ms,51 ms,52 ms,50.67 ms,No
+supremecourt.gov.ly,6,,10.202.126.17,50 ms,48 ms,41 ms,46.33 ms,No
+supremecourt.gov.ly,7,,197.215.130.132,102 ms,59 ms,59 ms,73.33 ms,No
+supremecourt.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,119 ms,73 ms,71 ms,87.67 ms,No
+supremecourt.gov.ly,9,,62.75.4.154,204 ms,158 ms,155 ms,172.33 ms,No
+supremecourt.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,174 ms,154 ms,159 ms,162.33 ms,No
+supremecourt.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,*,*,168 ms,168.00 ms,Yes
+supremecourt.gov.ly,12,be3500.ccr42.ams03.atlas.cogentco.com,154.54.60.25,197 ms,156 ms,153 ms,168.67 ms,No
+supremecourt.gov.ly,13,be4357.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.62.249,194 ms,160 ms,153 ms,169.00 ms,No
+supremecourt.gov.ly,14,,149.29.2.58,186 ms,154 ms,158 ms,166.00 ms,No
+supremecourt.gov.ly,15,cloudproxy10120.sucuri.net,192.124.249.120,188 ms,153 ms,160 ms,167.00 ms,No
+ssf.gov.ly,1,,172.20.10.1,20 ms,18 ms,14 ms,17.33 ms,No
+ssf.gov.ly,2,,,*,*,*,,Yes
+ssf.gov.ly,3,,10.202.61.13,91 ms,61 ms,57 ms,69.67 ms,No
+ssf.gov.ly,4,,10.202.63.2,88 ms,47 ms,49 ms,61.33 ms,No
+ssf.gov.ly,5,,156.38.32.26,144 ms,45 ms,38 ms,75.67 ms,No
+ssf.gov.ly,6,,10.202.126.17,42 ms,47 ms,40 ms,43.00 ms,No
+ssf.gov.ly,7,,197.215.130.132,64 ms,62 ms,57 ms,61.00 ms,No
+ssf.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,111 ms,80 ms,79 ms,90.00 ms,No
+ssf.gov.ly,9,,62.75.6.210,152 ms,118 ms,165 ms,145.00 ms,No
+ssf.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,87 ms,81 ms,123 ms,97.00 ms,No
+ssf.gov.ly,11,,,*,*,*,,Yes
+ssf.gov.ly,12,be3499.ccr41.ams03.atlas.cogentco.com,154.54.60.21,128 ms,160 ms,154 ms,147.33 ms,No
+ssf.gov.ly,13,be3343.ccr41.fra05.atlas.cogentco.com,154.54.62.141,265 ms,155 ms,167 ms,195.67 ms,No
+ssf.gov.ly,14,be5485.rcr31.fra06.atlas.cogentco.com,154.54.77.54,109 ms,185 ms,271 ms,188.33 ms,No
+ssf.gov.ly,15,be4516.agr21.fra06.atlas.cogentco.com,154.54.56.145,92 ms,91 ms,104 ms,95.67 ms,No
+ssf.gov.ly,16,,149.14.68.90,97 ms,151 ms,159 ms,135.67 ms,No
+ssf.gov.ly,17,cloudproxy10114.sucuri.net,192.124.249.114,101 ms,90 ms,157 ms,116.00 ms,No
+sis.moe.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+sis.moe.gov.ly,2,,,*,*,*,,Yes
+sis.moe.gov.ly,3,,10.202.61.13,132 ms,75 ms,26 ms,77.67 ms,No
+sis.moe.gov.ly,4,,10.202.63.2,60 ms,31 ms,28 ms,39.67 ms,No
+sis.moe.gov.ly,5,,156.38.32.26,61 ms,39 ms,31 ms,43.67 ms,No
+sis.moe.gov.ly,6,,10.202.126.17,77 ms,79 ms,77 ms,77.67 ms,No
+sis.moe.gov.ly,7,,197.215.130.132,125 ms,86 ms,79 ms,96.67 ms,No
+sis.moe.gov.ly,8,,197.215.130.1,186 ms,154 ms,89 ms,143.00 ms,No
+sis.moe.gov.ly,9,,197.215.137.2,191 ms,158 ms,154 ms,167.67 ms,No
+sis.moe.gov.ly,10,,,*,*,*,,Yes
+sis.moe.gov.ly,11,,,*,*,*,,Yes
+sis.moe.gov.ly,12,,41.74.74.70,92 ms,73 ms,79 ms,81.33 ms,No
+sis.moe.gov.ly,13,,41.74.74.71,130 ms,153 ms,159 ms,147.33 ms,No
+sis.moe.gov.ly,14,,,*,*,*,,Yes
+sis.moe.gov.ly,15,,,*,*,*,,Yes
+sis.moe.gov.ly,16,,,*,*,*,,Yes
+sis.moe.gov.ly,17,,,*,*,*,,Yes
+sis.moe.gov.ly,18,,,*,*,*,,Yes
+sis.moe.gov.ly,19,,,*,*,*,,Yes
+sis.moe.gov.ly,20,,,*,*,*,,Yes
+sis.moe.gov.ly,21,,,*,*,*,,Yes
+sis.moe.gov.ly,22,,,*,*,*,,Yes
+sis.moe.gov.ly,23,,,*,*,*,,Yes
+sis.moe.gov.ly,24,,,*,*,*,,Yes
+sis.moe.gov.ly,25,,,*,*,*,,Yes
+sis.moe.gov.ly,26,,,*,*,*,,Yes
+sis.moe.gov.ly,27,,,*,*,*,,Yes
+sis.moe.gov.ly,28,,,*,*,*,,Yes
+sis.moe.gov.ly,29,,,*,*,*,,Yes
+sis.moe.gov.ly,30,,,*,*,*,,Yes
+www.aca.gov.ly,1,,172.20.10.1,30 ms,13 ms,23 ms,22.00 ms,No
+www.aca.gov.ly,2,,,*,*,*,,Yes
+www.aca.gov.ly,3,,10.202.61.13,81 ms,121 ms,60 ms,87.33 ms,No
+www.aca.gov.ly,4,,10.202.63.2,86 ms,42 ms,58 ms,62.00 ms,No
+www.aca.gov.ly,5,,156.38.32.26,76 ms,54 ms,37 ms,55.67 ms,No
+www.aca.gov.ly,6,,10.202.126.17,78 ms,39 ms,50 ms,55.67 ms,No
+www.aca.gov.ly,7,,197.215.130.132,77 ms,58 ms,60 ms,65.00 ms,No
+www.aca.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,95 ms,67 ms,49 ms,70.33 ms,No
+www.aca.gov.ly,9,,62.75.4.154,209 ms,159 ms,153 ms,173.67 ms,No
+www.aca.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,171 ms,152 ms,160 ms,161.00 ms,No
+www.aca.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,192 ms,115 ms,*,153.50 ms,Yes
+www.aca.gov.ly,12,be3499.ccr41.ams03.atlas.cogentco.com,154.54.60.21,140 ms,159 ms,159 ms,152.67 ms,No
+www.aca.gov.ly,13,be2950.ccr42.fra05.atlas.cogentco.com,154.54.72.42,194 ms,159 ms,159 ms,170.67 ms,No
+www.aca.gov.ly,14,be5484.rcr22.fra06.atlas.cogentco.com,130.117.1.2,204 ms,159 ms,160 ms,174.33 ms,No
+www.aca.gov.ly,15,be2844.agr21.fra06.atlas.cogentco.com,130.117.0.30,198 ms,158 ms,154 ms,170.00 ms,No
+www.aca.gov.ly,16,,149.14.68.90,183 ms,154 ms,159 ms,165.33 ms,No
+www.aca.gov.ly,17,cloudproxy10026.sucuri.net,192.124.249.26,181 ms,154 ms,159 ms,164.67 ms,No
+vac.ncdc.gov.ly,1,,172.20.10.1,25 ms,25 ms,21 ms,23.67 ms,No
+vac.ncdc.gov.ly,2,,,*,*,*,,Yes
+vac.ncdc.gov.ly,3,,10.202.61.13,85 ms,49 ms,52 ms,62.00 ms,No
+vac.ncdc.gov.ly,4,,10.202.63.2,59 ms,52 ms,40 ms,50.33 ms,No
+vac.ncdc.gov.ly,5,,156.38.32.26,85 ms,53 ms,49 ms,62.33 ms,No
+vac.ncdc.gov.ly,6,,10.202.126.17,105 ms,54 ms,39 ms,66.00 ms,No
+vac.ncdc.gov.ly,7,,197.215.130.132,83 ms,78 ms,80 ms,80.33 ms,No
+vac.ncdc.gov.ly,8,,197.215.130.1,169 ms,153 ms,79 ms,133.67 ms,No
+vac.ncdc.gov.ly,9,,197.215.136.4,100 ms,74 ms,79 ms,84.33 ms,No
+vac.ncdc.gov.ly,10,,,*,*,*,,Yes
+vac.ncdc.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,99 ms,100 ms,142 ms,113.67 ms,No
+vac.ncdc.gov.ly,12,,,*,*,*,,Yes
+vac.ncdc.gov.ly,13,,,*,*,*,,Yes
+vac.ncdc.gov.ly,14,,,*,*,*,,Yes
+vac.ncdc.gov.ly,15,,,*,*,*,,Yes
+vac.ncdc.gov.ly,16,,,*,*,*,,Yes
+vac.ncdc.gov.ly,17,,,*,*,*,,Yes
+vac.ncdc.gov.ly,18,,,*,*,*,,Yes
+vac.ncdc.gov.ly,19,,,*,*,*,,Yes
+vac.ncdc.gov.ly,20,,,*,*,*,,Yes
+vac.ncdc.gov.ly,21,,,*,*,*,,Yes
+vac.ncdc.gov.ly,22,,,*,*,*,,Yes
+vac.ncdc.gov.ly,23,,,*,*,*,,Yes
+vac.ncdc.gov.ly,24,,,*,*,*,,Yes
+vac.ncdc.gov.ly,25,,,*,*,*,,Yes
+vac.ncdc.gov.ly,26,,,*,*,*,,Yes
+vac.ncdc.gov.ly,27,,,*,*,*,,Yes
+vac.ncdc.gov.ly,28,,,*,*,*,,Yes
+vac.ncdc.gov.ly,29,,,*,*,*,,Yes
+vac.ncdc.gov.ly,30,,,*,*,*,,Yes
+his.phif.gov.ly,1,,172.20.10.1,29 ms,20 ms,15 ms,21.33 ms,No
+his.phif.gov.ly,2,,,*,*,*,,Yes
+his.phif.gov.ly,3,,10.202.61.13,69 ms,80 ms,59 ms,69.33 ms,No
+his.phif.gov.ly,4,,10.202.63.2,88 ms,50 ms,70 ms,69.33 ms,No
+his.phif.gov.ly,5,,156.38.32.26,81 ms,47 ms,60 ms,62.67 ms,No
+his.phif.gov.ly,6,,10.202.126.17,77 ms,50 ms,60 ms,62.33 ms,No
+his.phif.gov.ly,7,,156.38.63.193,150 ms,93 ms,54 ms,99.00 ms,No
+his.phif.gov.ly,8,,10.202.55.42,119 ms,106 ms,61 ms,95.33 ms,No
+his.phif.gov.ly,9,,10.240.1.2,101 ms,77 ms,77 ms,85.00 ms,No
+his.phif.gov.ly,10,,,*,*,*,,Yes
+his.phif.gov.ly,11,,156.38.60.29,94 ms,79 ms,76 ms,83.00 ms,No
+his.phif.gov.ly,12,,100.127.255.10,79 ms,71 ms,79 ms,76.33 ms,No
+his.phif.gov.ly,13,,156.38.58.27,145 ms,152 ms,80 ms,125.67 ms,No
+his.phif.gov.ly,14,,156.38.58.27,98 ms,60 ms,71 ms,76.33 ms,No
+www.health.gov.ly,1,,172.20.10.1,16 ms,28 ms,16 ms,20.00 ms,No
+www.health.gov.ly,2,,,*,*,*,,Yes
+www.health.gov.ly,3,,10.202.61.9,89 ms,40 ms,40 ms,56.33 ms,No
+www.health.gov.ly,4,,10.202.63.0,71 ms,43 ms,56 ms,56.67 ms,No
+www.health.gov.ly,5,,156.38.32.26,74 ms,49 ms,50 ms,57.67 ms,No
+www.health.gov.ly,6,,10.202.126.17,74 ms,54 ms,46 ms,58.00 ms,No
+www.health.gov.ly,7,,197.215.130.132,246 ms,73 ms,80 ms,133.00 ms,No
+www.health.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,79 ms,55 ms,137 ms,90.33 ms,No
+www.health.gov.ly,9,,62.75.4.170,160 ms,153 ms,160 ms,157.67 ms,No
+www.health.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,166 ms,164 ms,236 ms,188.67 ms,No
+www.health.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,*,*,189 ms,189.00 ms,Yes
+www.health.gov.ly,12,be3500.ccr42.ams03.atlas.cogentco.com,154.54.60.25,325 ms,128 ms,127 ms,193.33 ms,No
+www.health.gov.ly,13,be3343.ccr41.fra05.atlas.cogentco.com,154.54.62.141,198 ms,159 ms,154 ms,170.33 ms,No
+www.health.gov.ly,14,be7948.rcr22.fra06.atlas.cogentco.com,154.54.72.125,158 ms,182 ms,159 ms,166.33 ms,No
+www.health.gov.ly,15,be4516.agr21.fra06.atlas.cogentco.com,154.54.56.145,126 ms,148 ms,154 ms,142.67 ms,No
+www.health.gov.ly,16,,149.14.68.90,183 ms,158 ms,157 ms,166.00 ms,No
+www.health.gov.ly,17,cloudproxy10089.sucuri.net,192.124.249.89,166 ms,160 ms,158 ms,161.33 ms,No
+nissa.gov.ly,1,,172.20.10.1,48 ms,28 ms,33 ms,36.33 ms,No
+nissa.gov.ly,2,,,*,*,*,,Yes
+nissa.gov.ly,3,,10.202.61.13,81 ms,73 ms,58 ms,70.67 ms,No
+nissa.gov.ly,4,,10.202.63.2,70 ms,53 ms,52 ms,58.33 ms,No
+nissa.gov.ly,5,,156.38.32.26,79 ms,71 ms,50 ms,66.67 ms,No
+nissa.gov.ly,6,,10.202.126.17,100 ms,70 ms,222 ms,130.67 ms,No
+nissa.gov.ly,7,,197.215.130.132,176 ms,57 ms,79 ms,104.00 ms,No
+nissa.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,79 ms,79 ms,79 ms,79.00 ms,No
+nissa.gov.ly,9,,172.68.60.2,142 ms,80 ms,79 ms,100.33 ms,No
+nissa.gov.ly,10,,104.26.13.174,78 ms,106 ms,72 ms,85.33 ms,No
+wafed.gov.ly,1,,172.20.10.1,20 ms,15 ms,24 ms,19.67 ms,No
+wafed.gov.ly,2,,,*,*,*,,Yes
+wafed.gov.ly,3,,10.202.61.13,89 ms,69 ms,101 ms,86.33 ms,No
+wafed.gov.ly,4,,10.202.63.2,31 ms,37 ms,43 ms,37.00 ms,No
+wafed.gov.ly,5,,156.38.32.26,45 ms,47 ms,35 ms,42.33 ms,No
+wafed.gov.ly,6,,10.202.126.17,44 ms,36 ms,71 ms,50.33 ms,No
+wafed.gov.ly,7,,197.215.130.132,58 ms,45 ms,45 ms,49.33 ms,No
+wafed.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,114 ms,73 ms,95 ms,94.00 ms,No
+wafed.gov.ly,9,,62.75.27.198,91 ms,149 ms,84 ms,108.00 ms,No
+wafed.gov.ly,10,,62.75.10.2,267 ms,161 ms,109 ms,179.00 ms,No
+wafed.gov.ly,11,,162.158.84.173,186 ms,159 ms,155 ms,166.67 ms,No
+wafed.gov.ly,12,,104.21.63.161,172 ms,152 ms,159 ms,161.00 ms,No
+lajna.gov.ly,1,,172.20.10.1,24 ms,22 ms,22 ms,22.67 ms,No
+lajna.gov.ly,2,,,*,*,*,,Yes
+lajna.gov.ly,3,,10.202.61.9,82 ms,70 ms,84 ms,78.67 ms,No
+lajna.gov.ly,4,,10.202.63.0,135 ms,46 ms,42 ms,74.33 ms,No
+lajna.gov.ly,5,,156.38.32.26,46 ms,48 ms,48 ms,47.33 ms,No
+lajna.gov.ly,6,,10.202.126.17,55 ms,59 ms,34 ms,49.33 ms,No
+lajna.gov.ly,7,,156.38.63.195,75 ms,50 ms,61 ms,62.00 ms,No
+lajna.gov.ly,8,,10.202.55.38,85 ms,78 ms,77 ms,80.00 ms,No
+lajna.gov.ly,9,,10.240.1.0,97 ms,84 ms,102 ms,94.33 ms,No
+lajna.gov.ly,10,,156.38.63.30,*,101 ms,*,101.00 ms,Yes
+lajna.gov.ly,11,,156.38.63.1,69 ms,81 ms,120 ms,90.00 ms,No
+lajna.gov.ly,12,,156.38.61.134,123 ms,79 ms,62 ms,88.00 ms,No
+lajna.gov.ly,13,,100.127.254.1,57 ms,52 ms,56 ms,55.00 ms,No
+lajna.gov.ly,14,,156.38.56.56,75 ms,67 ms,74 ms,72.00 ms,No
+lajna.gov.ly,15,,,*,*,*,,Yes
+lajna.gov.ly,16,,,*,*,*,,Yes
+lajna.gov.ly,17,,,*,*,*,,Yes
+lajna.gov.ly,18,,,*,*,*,,Yes
+lajna.gov.ly,19,,,*,*,*,,Yes
+lajna.gov.ly,20,,,*,*,*,,Yes
+lajna.gov.ly,21,,,*,*,*,,Yes
+lajna.gov.ly,22,,,*,*,*,,Yes
+lajna.gov.ly,23,,,*,*,*,,Yes
+lajna.gov.ly,24,,,*,*,*,,Yes
+lajna.gov.ly,25,,,*,*,*,,Yes
+lajna.gov.ly,26,,,*,*,*,,Yes
+lajna.gov.ly,27,,,*,*,*,,Yes
+lajna.gov.ly,28,,,*,*,*,,Yes
+lajna.gov.ly,29,,,*,*,*,,Yes
+lajna.gov.ly,30,,,*,*,*,,Yes
+tax.gov.ly,1,,172.20.10.1,21 ms,24 ms,22 ms,22.33 ms,No
+tax.gov.ly,2,,,*,*,*,,Yes
+tax.gov.ly,3,,10.202.61.9,60 ms,59 ms,50 ms,56.33 ms,No
+tax.gov.ly,4,,10.202.63.0,89 ms,64 ms,57 ms,70.00 ms,No
+tax.gov.ly,5,,156.38.32.26,72 ms,49 ms,28 ms,49.67 ms,No
+tax.gov.ly,6,,10.202.126.17,102 ms,62 ms,35 ms,66.33 ms,No
+tax.gov.ly,7,,197.215.130.132,63 ms,63 ms,31 ms,52.33 ms,No
+tax.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,117 ms,74 ms,163 ms,118.00 ms,No
+tax.gov.ly,9,,62.75.27.198,116 ms,73 ms,80 ms,89.67 ms,No
+tax.gov.ly,10,ae7-0.fra30.core-backbone.com,5.56.17.181,123 ms,159 ms,160 ms,147.33 ms,No
+tax.gov.ly,11,ae1-2081.sth10.core-backbone.com,80.255.14.194,117 ms,159 ms,159 ms,145.00 ms,No
+tax.gov.ly,12,core-backbone.hetzner.com,80.255.15.126,183 ms,153 ms,159 ms,165.00 ms,No
+tax.gov.ly,13,core52.sto.hetzner.com,213.239.252.65,192 ms,158 ms,154 ms,168.00 ms,No
+tax.gov.ly,14,core32.hel1.hetzner.com,213.239.254.69,183 ms,159 ms,154 ms,165.33 ms,No
+tax.gov.ly,15,ex9k2.dc2.hel1.hetzner.com,213.239.224.142,185 ms,159 ms,155 ms,166.33 ms,No
+tax.gov.ly,16,ws03.server.ly,95.216.93.102,191 ms,124 ms,112 ms,142.33 ms,No
+www.planning.gov.ly,1,,172.20.10.1,8 ms,3 ms,5 ms,5.33 ms,No
+www.planning.gov.ly,2,,,*,*,*,,Yes
+www.planning.gov.ly,3,,10.202.61.9,53 ms,41 ms,60 ms,51.33 ms,No
+www.planning.gov.ly,4,,10.202.63.0,25 ms,27 ms,30 ms,27.33 ms,No
+www.planning.gov.ly,5,,156.38.32.26,33 ms,25 ms,19 ms,25.67 ms,No
+www.planning.gov.ly,6,,10.202.126.17,58 ms,21 ms,22 ms,33.67 ms,No
+www.planning.gov.ly,7,,197.215.130.132,62 ms,33 ms,57 ms,50.67 ms,No
+www.planning.gov.ly,8,,197.215.130.1,137 ms,80 ms,71 ms,96.00 ms,No
+www.planning.gov.ly,9,,197.215.137.2,114 ms,78 ms,80 ms,90.67 ms,No
+www.planning.gov.ly,10,,,*,*,*,,Yes
+www.planning.gov.ly,11,,,*,*,*,,Yes
+www.planning.gov.ly,12,,41.74.74.70,177 ms,77 ms,78 ms,110.67 ms,No
+www.planning.gov.ly,13,,41.74.74.71,110 ms,81 ms,154 ms,115.00 ms,No
+www.planning.gov.ly,14,,,*,*,*,,Yes
+www.planning.gov.ly,15,,,*,*,*,,Yes
+www.planning.gov.ly,16,,,*,*,*,,Yes
+www.planning.gov.ly,17,102.213.181.234.your-server.ly,102.213.181.234,93 ms,79 ms,83 ms,85.00 ms,No
+mhu.gov.ly,1,,172.20.10.1,16 ms,14 ms,23 ms,17.67 ms,No
+mhu.gov.ly,2,,,*,*,*,,Yes
+mhu.gov.ly,3,,10.202.61.13,74 ms,55 ms,50 ms,59.67 ms,No
+mhu.gov.ly,4,,10.202.63.2,106 ms,79 ms,51 ms,78.67 ms,No
+mhu.gov.ly,5,,156.38.32.26,70 ms,59 ms,68 ms,65.67 ms,No
+mhu.gov.ly,6,,10.202.126.17,69 ms,48 ms,56 ms,57.67 ms,No
+mhu.gov.ly,7,,197.215.130.132,154 ms,48 ms,39 ms,80.33 ms,No
+mhu.gov.ly,8,,197.215.130.1,102 ms,122 ms,92 ms,105.33 ms,No
+mhu.gov.ly,9,,197.215.137.2,186 ms,153 ms,168 ms,169.00 ms,No
+mhu.gov.ly,10,,,*,*,*,,Yes
+mhu.gov.ly,11,,,*,*,*,,Yes
+mhu.gov.ly,12,,41.74.74.70,86 ms,60 ms,84 ms,76.67 ms,No
+mhu.gov.ly,13,,41.74.74.71,118 ms,73 ms,58 ms,83.00 ms,No
+mhu.gov.ly,14,,,*,*,*,,Yes
+mhu.gov.ly,15,,,*,*,*,,Yes
+mhu.gov.ly,16,,,*,*,*,,Yes
+mhu.gov.ly,17,ls47.server.ly,102.213.181.3,142 ms,80 ms,78 ms,100.00 ms,No
+www.tve.gov.ly,1,,172.20.10.1,3 ms,1 ms,3 ms,2.33 ms,No
+www.tve.gov.ly,2,,,*,*,*,,Yes
+www.tve.gov.ly,3,,10.202.61.9,51 ms,53 ms,56 ms,53.33 ms,No
+www.tve.gov.ly,4,,10.202.63.0,61 ms,51 ms,56 ms,56.00 ms,No
+www.tve.gov.ly,5,,156.38.32.26,40 ms,25 ms,22 ms,29.00 ms,No
+www.tve.gov.ly,6,,10.202.126.17,63 ms,46 ms,40 ms,49.67 ms,No
+www.tve.gov.ly,7,,197.215.130.132,63 ms,38 ms,87 ms,62.67 ms,No
+www.tve.gov.ly,8,,197.215.130.1,125 ms,74 ms,79 ms,92.67 ms,No
+www.tve.gov.ly,9,,197.215.137.2,128 ms,83 ms,151 ms,120.67 ms,No
+www.tve.gov.ly,10,,,*,*,*,,Yes
+www.tve.gov.ly,11,,,*,*,*,,Yes
+www.tve.gov.ly,12,,41.74.74.70,175 ms,145 ms,84 ms,134.67 ms,No
+www.tve.gov.ly,13,,41.74.74.71,100 ms,85 ms,154 ms,113.00 ms,No
+www.tve.gov.ly,14,,,*,*,*,,Yes
+www.tve.gov.ly,15,,,*,*,*,,Yes
+www.tve.gov.ly,16,,,*,*,*,,Yes
+www.tve.gov.ly,17,tve.server.ly,102.213.181.2,151 ms,79 ms,73 ms,101.00 ms,No
+site.ncdc.gov.ly,1,,172.20.10.1,3 ms,4 ms,1 ms,2.67 ms,No
+site.ncdc.gov.ly,2,,,*,*,*,,Yes
+site.ncdc.gov.ly,3,,10.202.61.9,55 ms,19 ms,31 ms,35.00 ms,No
+site.ncdc.gov.ly,4,,10.202.63.0,63 ms,55 ms,59 ms,59.00 ms,No
+site.ncdc.gov.ly,5,,156.38.32.26,85 ms,59 ms,29 ms,57.67 ms,No
+site.ncdc.gov.ly,6,,10.202.126.17,73 ms,33 ms,96 ms,67.33 ms,No
+site.ncdc.gov.ly,7,,197.215.130.132,75 ms,41 ms,38 ms,51.33 ms,No
+site.ncdc.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,133 ms,248 ms,46 ms,142.33 ms,No
+site.ncdc.gov.ly,9,,62.75.27.206,109 ms,163 ms,151 ms,141.00 ms,No
+site.ncdc.gov.ly,10,ae7-0.fra30.core-backbone.com,5.56.17.181,191 ms,88 ms,149 ms,142.67 ms,No
+site.ncdc.gov.ly,11,ae1-2081.sth10.core-backbone.com,80.255.14.194,175 ms,154 ms,160 ms,163.00 ms,No
+site.ncdc.gov.ly,12,core-backbone.hetzner.com,80.255.15.126,193 ms,153 ms,159 ms,168.33 ms,No
+site.ncdc.gov.ly,13,core53.sto.hetzner.com,213.239.252.73,122 ms,94 ms,88 ms,101.33 ms,No
+site.ncdc.gov.ly,14,core32.hel1.hetzner.com,213.239.254.69,129 ms,153 ms,154 ms,145.33 ms,No
+site.ncdc.gov.ly,15,ex9k1.dc8.hel1.hetzner.com,213.239.245.158,189 ms,153 ms,160 ms,167.33 ms,No
+site.ncdc.gov.ly,16,ncdc-hz.server.ly,65.108.38.245,187 ms,154 ms,158 ms,166.33 ms,No
+www.nda.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+www.nda.gov.ly,2,,,*,*,*,,Yes
+www.nda.gov.ly,3,,10.202.61.13,60 ms,30 ms,38 ms,42.67 ms,No
+www.nda.gov.ly,4,,10.202.63.2,51 ms,30 ms,30 ms,37.00 ms,No
+www.nda.gov.ly,5,,156.38.32.26,79 ms,26 ms,33 ms,46.00 ms,No
+www.nda.gov.ly,6,,10.202.126.17,63 ms,61 ms,33 ms,52.33 ms,No
+www.nda.gov.ly,7,,197.215.130.132,108 ms,64 ms,60 ms,77.33 ms,No
+www.nda.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,68 ms,79 ms,78 ms,75.00 ms,No
+www.nda.gov.ly,9,,62.75.4.170,200 ms,154 ms,164 ms,172.67 ms,No
+www.nda.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,199 ms,159 ms,153 ms,170.33 ms,No
+www.nda.gov.ly,11,adm-bb1-link.ip.twelve99.net,62.115.138.166,183 ms,144 ms,140 ms,155.67 ms,No
+www.nda.gov.ly,12,adm-b10-link.ip.twelve99.net,62.115.120.229,172 ms,152 ms,159 ms,161.00 ms,No
+www.nda.gov.ly,13,a2hosting-ic-370345.ip.twelve99-cust.net,62.115.145.217,194 ms,158 ms,154 ms,168.67 ms,No
+www.nda.gov.ly,14,e1-2.NL1-C1-040701_0209-45.a2webhosting.com,69.48.138.11,252 ms,160 ms,*,206.00 ms,Yes
+www.nda.gov.ly,15,,,*,*,*,,Yes
+www.nda.gov.ly,16,server.lmc.ly,185.146.21.7,139 ms,158 ms,84 ms,127.00 ms,No
+es.eidc.gov.ly,1,,172.20.10.1,3 ms,2 ms,1 ms,2.00 ms,No
+es.eidc.gov.ly,2,,,*,*,*,,Yes
+es.eidc.gov.ly,3,,10.202.61.9,42 ms,40 ms,40 ms,40.67 ms,No
+es.eidc.gov.ly,4,,10.202.63.0,31 ms,33 ms,30 ms,31.33 ms,No
+es.eidc.gov.ly,5,,156.38.32.26,54 ms,34 ms,31 ms,39.67 ms,No
+es.eidc.gov.ly,6,,10.202.126.17,66 ms,27 ms,32 ms,41.67 ms,No
+es.eidc.gov.ly,7,,197.215.130.132,62 ms,31 ms,47 ms,46.67 ms,No
+es.eidc.gov.ly,8,,197.215.130.1,106 ms,74 ms,79 ms,86.33 ms,No
+es.eidc.gov.ly,9,,197.215.136.4,80 ms,58 ms,131 ms,89.67 ms,No
+es.eidc.gov.ly,10,,,*,*,*,,Yes
+es.eidc.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,96 ms,72 ms,79 ms,82.33 ms,No
+es.eidc.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,108 ms,74 ms,79 ms,87.00 ms,No
+es.eidc.gov.ly,13,vweb3.lttnet.net,62.240.36.40,117 ms,88 ms,72 ms,92.33 ms,No
+finalresults.nec.gov.ly,1,,172.20.10.1,7 ms,14 ms,3 ms,8.00 ms,No
+finalresults.nec.gov.ly,2,,,*,*,*,,Yes
+finalresults.nec.gov.ly,3,,10.202.61.13,44 ms,49 ms,70 ms,54.33 ms,No
+finalresults.nec.gov.ly,4,,10.202.63.2,64 ms,30 ms,58 ms,50.67 ms,No
+finalresults.nec.gov.ly,5,,156.38.32.26,101 ms,63 ms,50 ms,71.33 ms,No
+finalresults.nec.gov.ly,6,,10.202.126.17,61 ms,45 ms,25 ms,43.67 ms,No
+finalresults.nec.gov.ly,7,,156.38.63.195,67 ms,54 ms,36 ms,52.33 ms,No
+finalresults.nec.gov.ly,8,,10.202.55.38,80 ms,75 ms,78 ms,77.67 ms,No
+finalresults.nec.gov.ly,9,,10.240.1.0,153 ms,76 ms,76 ms,101.67 ms,No
+finalresults.nec.gov.ly,10,,,*,*,*,,Yes
+finalresults.nec.gov.ly,11,,156.38.60.29,109 ms,145 ms,78 ms,110.67 ms,No
+finalresults.nec.gov.ly,12,,100.127.255.2,217 ms,159 ms,154 ms,176.67 ms,No
+finalresults.nec.gov.ly,13,,,*,*,*,,Yes
+finalresults.nec.gov.ly,14,,,*,*,*,,Yes
+finalresults.nec.gov.ly,15,,,*,*,*,,Yes
+finalresults.nec.gov.ly,16,,,*,*,*,,Yes
+finalresults.nec.gov.ly,17,,,*,*,*,,Yes
+finalresults.nec.gov.ly,18,,,*,*,*,,Yes
+finalresults.nec.gov.ly,19,,,*,*,*,,Yes
+finalresults.nec.gov.ly,20,,,*,*,*,,Yes
+finalresults.nec.gov.ly,21,,,*,*,*,,Yes
+finalresults.nec.gov.ly,22,,,*,*,*,,Yes
+finalresults.nec.gov.ly,23,,,*,*,*,,Yes
+finalresults.nec.gov.ly,24,,,*,*,*,,Yes
+finalresults.nec.gov.ly,25,,,*,*,*,,Yes
+finalresults.nec.gov.ly,26,,,*,*,*,,Yes
+finalresults.nec.gov.ly,27,,,*,*,*,,Yes
+finalresults.nec.gov.ly,28,,,*,*,*,,Yes
+finalresults.nec.gov.ly,29,,,*,*,*,,Yes
+finalresults.nec.gov.ly,30,,,*,*,*,,Yes
+industry.gov.ly,1,,172.20.10.1,3 ms,2 ms,1 ms,2.00 ms,No
+industry.gov.ly,2,,,*,*,*,,Yes
+industry.gov.ly,3,,10.202.61.9,90 ms,62 ms,49 ms,67.00 ms,No
+industry.gov.ly,4,,10.202.63.0,85 ms,58 ms,30 ms,57.67 ms,No
+industry.gov.ly,5,,156.38.32.26,53 ms,43 ms,78 ms,58.00 ms,No
+industry.gov.ly,6,,10.202.126.17,75 ms,45 ms,65 ms,61.67 ms,No
+industry.gov.ly,7,,197.215.130.132,85 ms,76 ms,36 ms,65.67 ms,No
+industry.gov.ly,8,,197.215.130.1,90 ms,198 ms,99 ms,129.00 ms,No
+industry.gov.ly,9,,197.215.136.4,195 ms,159 ms,80 ms,144.67 ms,No
+industry.gov.ly,10,,,*,*,*,,Yes
+industry.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,157 ms,153 ms,159 ms,156.33 ms,No
+industry.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,105 ms,164 ms,154 ms,141.00 ms,No
+industry.gov.ly,13,vweb7.lttnet.net,62.240.36.36,190 ms,155 ms,159 ms,168.00 ms,No
+www.libya.gov.ly,1,,172.20.10.1,22 ms,29 ms,39 ms,30.00 ms,No
+www.libya.gov.ly,2,,,*,*,*,,Yes
+www.libya.gov.ly,3,,10.202.61.9,142 ms,61 ms,60 ms,87.67 ms,No
+www.libya.gov.ly,4,,10.202.63.0,92 ms,89 ms,79 ms,86.67 ms,No
+www.libya.gov.ly,5,,156.38.32.26,65 ms,39 ms,38 ms,47.33 ms,No
+www.libya.gov.ly,6,,10.202.126.17,30 ms,52 ms,57 ms,46.33 ms,No
+www.libya.gov.ly,7,,197.215.130.132,158 ms,73 ms,79 ms,103.33 ms,No
+www.libya.gov.ly,8,,197.215.130.1,172 ms,64 ms,82 ms,106.00 ms,No
+www.libya.gov.ly,9,,197.215.136.4,175 ms,78 ms,74 ms,109.00 ms,No
+www.libya.gov.ly,10,,,*,*,*,,Yes
+www.libya.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,113 ms,74 ms,79 ms,88.67 ms,No
+www.libya.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,114 ms,55 ms,149 ms,106.00 ms,No
+www.libya.gov.ly,13,vweb3.lttnet.net,62.240.36.40,130 ms,243 ms,64 ms,145.67 ms,No
+ghc.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+ghc.gov.ly,2,,,*,*,*,,Yes
+ghc.gov.ly,3,,10.202.61.9,130 ms,40 ms,39 ms,69.67 ms,No
+ghc.gov.ly,4,,10.202.63.0,71 ms,36 ms,28 ms,45.00 ms,No
+ghc.gov.ly,5,,156.38.32.26,82 ms,59 ms,59 ms,66.67 ms,No
+ghc.gov.ly,6,,10.202.126.17,86 ms,32 ms,36 ms,51.33 ms,No
+ghc.gov.ly,7,,197.215.130.132,118 ms,78 ms,79 ms,91.67 ms,No
+ghc.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,105 ms,73 ms,80 ms,86.00 ms,No
+ghc.gov.ly,9,,62.75.4.154,122 ms,159 ms,108 ms,129.67 ms,No
+ghc.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,155 ms,161 ms,159 ms,158.33 ms,No
+ghc.gov.ly,11,,,*,*,*,,Yes
+ghc.gov.ly,12,be3499.ccr41.ams03.atlas.cogentco.com,154.54.60.21,149 ms,151 ms,159 ms,153.00 ms,No
+ghc.gov.ly,13,be4357.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.62.249,195 ms,153 ms,159 ms,169.00 ms,No
+ghc.gov.ly,14,,149.29.2.58,203 ms,155 ms,160 ms,172.67 ms,No
+ghc.gov.ly,15,cloudproxy10137.sucuri.net,192.124.249.137,184 ms,159 ms,153 ms,165.33 ms,No
+www.lgm.gov.ly,1,,172.20.10.1,3 ms,2 ms,2 ms,2.33 ms,No
+www.lgm.gov.ly,2,,,*,*,*,,Yes
+www.lgm.gov.ly,3,,10.202.61.9,64 ms,40 ms,39 ms,47.67 ms,No
+www.lgm.gov.ly,4,,10.202.63.0,64 ms,32 ms,31 ms,42.33 ms,No
+www.lgm.gov.ly,5,,156.38.32.26,56 ms,27 ms,32 ms,38.33 ms,No
+www.lgm.gov.ly,6,,10.202.126.17,60 ms,36 ms,26 ms,40.67 ms,No
+www.lgm.gov.ly,7,,156.38.63.193,74 ms,87 ms,35 ms,65.33 ms,No
+www.lgm.gov.ly,8,,10.202.55.36,114 ms,73 ms,80 ms,89.00 ms,No
+www.lgm.gov.ly,9,,10.240.1.0,115 ms,42 ms,38 ms,65.00 ms,No
+www.lgm.gov.ly,10,,,*,*,*,,Yes
+www.lgm.gov.ly,11,,156.38.63.1,142 ms,77 ms,75 ms,98.00 ms,No
+www.lgm.gov.ly,12,,156.38.61.134,106 ms,81 ms,79 ms,88.67 ms,No
+www.lgm.gov.ly,13,,100.127.254.1,92 ms,73 ms,80 ms,81.67 ms,No
+www.lgm.gov.ly,14,,,*,*,*,,Yes
+www.lgm.gov.ly,15,,,*,*,*,,Yes
+www.lgm.gov.ly,16,,,*,*,*,,Yes
+www.lgm.gov.ly,17,,,*,*,*,,Yes
+www.lgm.gov.ly,18,,,*,*,*,,Yes
+www.lgm.gov.ly,19,,,*,*,*,,Yes
+www.lgm.gov.ly,20,,,*,*,*,,Yes
+www.lgm.gov.ly,21,,,*,*,*,,Yes
+www.lgm.gov.ly,22,,,*,*,*,,Yes
+www.lgm.gov.ly,23,,,*,*,*,,Yes
+www.lgm.gov.ly,24,,,*,*,*,,Yes
+www.lgm.gov.ly,25,,,*,*,*,,Yes
+www.lgm.gov.ly,26,,,*,*,*,,Yes
+www.lgm.gov.ly,27,,,*,*,*,,Yes
+www.lgm.gov.ly,28,,,*,*,*,,Yes
+www.lgm.gov.ly,29,,,*,*,*,,Yes
+www.lgm.gov.ly,30,,,*,*,*,,Yes
+rctoc.gov.ly,1,,172.20.10.1,18 ms,30 ms,22 ms,23.33 ms,No
+rctoc.gov.ly,2,,,*,*,*,,Yes
+rctoc.gov.ly,3,,10.202.61.9,152 ms,49 ms,40 ms,80.33 ms,No
+rctoc.gov.ly,4,,10.202.63.0,44 ms,57 ms,58 ms,53.00 ms,No
+rctoc.gov.ly,5,,156.38.32.26,32 ms,27 ms,26 ms,28.33 ms,No
+rctoc.gov.ly,6,,10.202.126.17,59 ms,40 ms,71 ms,56.67 ms,No
+rctoc.gov.ly,7,,197.215.130.132,111 ms,54 ms,76 ms,80.33 ms,No
+rctoc.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,58 ms,56 ms,62 ms,58.67 ms,No
+rctoc.gov.ly,9,,172.68.60.2,104 ms,63 ms,81 ms,82.67 ms,No
+rctoc.gov.ly,10,,104.26.14.134,120 ms,64 ms,96 ms,93.33 ms,No
+civil-service.gov.ly,1,,172.20.10.1,18 ms,22 ms,14 ms,18.00 ms,No
+civil-service.gov.ly,2,,,*,*,*,,Yes
+civil-service.gov.ly,3,,10.202.61.13,59 ms,53 ms,57 ms,56.33 ms,No
+civil-service.gov.ly,4,,10.202.63.2,74 ms,33 ms,28 ms,45.00 ms,No
+civil-service.gov.ly,5,,156.38.32.26,22 ms,20 ms,18 ms,20.00 ms,No
+civil-service.gov.ly,6,,10.202.126.17,35 ms,31 ms,16 ms,27.33 ms,No
+civil-service.gov.ly,7,,197.215.130.132,71 ms,26 ms,29 ms,42.00 ms,No
+civil-service.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,45 ms,34 ms,29 ms,36.00 ms,No
+civil-service.gov.ly,9,,62.75.27.202,108 ms,74 ms,79 ms,87.00 ms,No
+civil-service.gov.ly,10,oteglobe-gw.hetzner.com,213.133.113.37,155 ms,74 ms,167 ms,132.00 ms,No
+civil-service.gov.ly,11,core5.fra.hetzner.com,213.239.224.222,172 ms,80 ms,73 ms,108.33 ms,No
+civil-service.gov.ly,12,core23.fsn1.hetzner.com,213.239.224.65,153 ms,165 ms,153 ms,157.00 ms,No
+civil-service.gov.ly,13,ex9k1.dc15.fsn1.hetzner.com,213.239.252.133,108 ms,160 ms,79 ms,115.67 ms,No
+civil-service.gov.ly,14,ws04.server.ly,116.202.225.210,193 ms,154 ms,89 ms,145.33 ms,No
+ldil.gia.gov.ly,1,,172.20.10.1,2 ms,1 ms,1 ms,1.33 ms,No
+ldil.gia.gov.ly,2,,,*,*,*,,Yes
+ldil.gia.gov.ly,3,,10.202.61.13,53 ms,29 ms,39 ms,40.33 ms,No
+ldil.gia.gov.ly,4,,10.202.63.2,76 ms,28 ms,22 ms,42.00 ms,No
+ldil.gia.gov.ly,5,,156.38.32.26,71 ms,24 ms,21 ms,38.67 ms,No
+ldil.gia.gov.ly,6,,10.202.126.17,61 ms,26 ms,31 ms,39.33 ms,No
+ldil.gia.gov.ly,7,,197.215.130.132,77 ms,48 ms,38 ms,54.33 ms,No
+ldil.gia.gov.ly,8,,197.215.130.1,142 ms,79 ms,79 ms,100.00 ms,No
+ldil.gia.gov.ly,9,,197.215.137.2,212 ms,73 ms,87 ms,124.00 ms,No
+ldil.gia.gov.ly,10,,197.215.149.237,148 ms,76 ms,76 ms,100.00 ms,No
+ldil.gia.gov.ly,11,,,*,*,*,,Yes
+ldil.gia.gov.ly,12,,,*,*,*,,Yes
+ldil.gia.gov.ly,13,,,*,*,*,,Yes
+ldil.gia.gov.ly,14,,,*,*,*,,Yes
+ldil.gia.gov.ly,15,,,*,*,*,,Yes
+ldil.gia.gov.ly,16,,,*,*,*,,Yes
+ldil.gia.gov.ly,17,,,*,*,*,,Yes
+ldil.gia.gov.ly,18,,,*,*,*,,Yes
+ldil.gia.gov.ly,19,,,*,*,*,,Yes
+ldil.gia.gov.ly,20,,,*,*,*,,Yes
+ldil.gia.gov.ly,21,,,*,*,*,,Yes
+ldil.gia.gov.ly,22,,,*,*,*,,Yes
+ldil.gia.gov.ly,23,,,*,*,*,,Yes
+ldil.gia.gov.ly,24,,,*,*,*,,Yes
+ldil.gia.gov.ly,25,,,*,*,*,,Yes
+ldil.gia.gov.ly,26,,,*,*,*,,Yes
+ldil.gia.gov.ly,27,,,*,*,*,,Yes
+ldil.gia.gov.ly,28,,,*,*,*,,Yes
+ldil.gia.gov.ly,29,,,*,*,*,,Yes
+ldil.gia.gov.ly,30,,,*,*,*,,Yes
+audit.gov.ly,1,,172.20.10.1,5 ms,3 ms,6 ms,4.67 ms,No
+audit.gov.ly,2,,,*,*,*,,Yes
+audit.gov.ly,3,,10.202.61.9,86 ms,69 ms,64 ms,73.00 ms,No
+audit.gov.ly,4,,10.202.63.0,75 ms,47 ms,39 ms,53.67 ms,No
+audit.gov.ly,5,,156.38.32.26,54 ms,48 ms,21 ms,41.00 ms,No
+audit.gov.ly,6,,10.202.126.17,48 ms,47 ms,61 ms,52.00 ms,No
+audit.gov.ly,7,,197.215.130.132,54 ms,96 ms,74 ms,74.67 ms,No
+audit.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,88 ms,42 ms,50 ms,60.00 ms,No
+audit.gov.ly,9,,62.75.4.154,190 ms,158 ms,79 ms,142.33 ms,No
+audit.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,179 ms,153 ms,159 ms,163.67 ms,No
+audit.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,*,*,219 ms,219.00 ms,Yes
+audit.gov.ly,12,be3500.ccr42.ams03.atlas.cogentco.com,154.54.60.25,140 ms,138 ms,163 ms,147.00 ms,No
+audit.gov.ly,13,be4356.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.59.253,196 ms,160 ms,153 ms,169.67 ms,No
+audit.gov.ly,14,,149.29.2.58,131 ms,159 ms,158 ms,149.33 ms,No
+audit.gov.ly,15,cloudproxy10161.sucuri.net,192.124.249.161,179 ms,154 ms,160 ms,164.33 ms,No
+www.phif.gov.ly,1,,172.20.10.1,16 ms,29 ms,27 ms,24.00 ms,No
+www.phif.gov.ly,2,,,*,*,*,,Yes
+www.phif.gov.ly,3,,10.202.61.13,132 ms,21 ms,30 ms,61.00 ms,No
+www.phif.gov.ly,4,,10.202.63.2,173 ms,25 ms,32 ms,76.67 ms,No
+www.phif.gov.ly,5,,156.38.32.26,30 ms,39 ms,29 ms,32.67 ms,No
+www.phif.gov.ly,6,,10.202.126.17,133 ms,23 ms,50 ms,68.67 ms,No
+www.phif.gov.ly,7,,197.215.130.132,81 ms,78 ms,80 ms,79.67 ms,No
+www.phif.gov.ly,8,,197.215.130.1,127 ms,74 ms,80 ms,93.67 ms,No
+www.phif.gov.ly,9,,197.215.137.2,117 ms,85 ms,78 ms,93.33 ms,No
+www.phif.gov.ly,10,,,*,*,*,,Yes
+www.phif.gov.ly,11,,,*,*,*,,Yes
+www.phif.gov.ly,12,,41.74.74.70,114 ms,73 ms,79 ms,88.67 ms,No
+www.phif.gov.ly,13,,41.74.74.71,158 ms,152 ms,78 ms,129.33 ms,No
+www.phif.gov.ly,14,,,*,*,*,,Yes
+www.phif.gov.ly,15,,,*,*,*,,Yes
+www.phif.gov.ly,16,,,*,*,*,,Yes
+www.phif.gov.ly,17,ls47.server.ly,102.213.181.3,120 ms,74 ms,53 ms,82.33 ms,No
+npc.gov.ly,1,,172.20.10.1,7 ms,7 ms,14 ms,9.33 ms,No
+npc.gov.ly,2,,,*,*,*,,Yes
+npc.gov.ly,3,,10.202.61.13,22 ms,49 ms,35 ms,35.33 ms,No
+npc.gov.ly,4,,10.202.63.2,*,*,36 ms,36.00 ms,Yes
+npc.gov.ly,5,,156.38.32.26,90 ms,45 ms,42 ms,59.00 ms,No
+npc.gov.ly,6,,10.202.126.17,44 ms,22 ms,31 ms,32.33 ms,No
+npc.gov.ly,7,,197.215.130.132,83 ms,48 ms,31 ms,54.00 ms,No
+npc.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,111 ms,79 ms,79 ms,89.67 ms,No
+npc.gov.ly,9,,62.75.6.2,113 ms,151 ms,83 ms,115.67 ms,No
+npc.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,124 ms,126 ms,74 ms,108.00 ms,No
+npc.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,*,110 ms,*,110.00 ms,Yes
+npc.gov.ly,12,be3499.ccr41.ams03.atlas.cogentco.com,154.54.60.21,198 ms,154 ms,159 ms,170.33 ms,No
+npc.gov.ly,13,be4357.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.62.249,184 ms,159 ms,98 ms,147.00 ms,No
+npc.gov.ly,14,,149.29.2.58,193 ms,153 ms,160 ms,168.67 ms,No
+npc.gov.ly,15,cloudproxy10006.sucuri.net,192.124.249.6,204 ms,146 ms,159 ms,169.67 ms,No
+lcma.gov.ly,1,,172.20.10.1,3 ms,1 ms,1 ms,1.67 ms,No
+lcma.gov.ly,2,,,*,*,*,,Yes
+lcma.gov.ly,3,,10.202.61.13,54 ms,116 ms,45 ms,71.67 ms,No
+lcma.gov.ly,4,,10.202.63.2,80 ms,55 ms,47 ms,60.67 ms,No
+lcma.gov.ly,5,,156.38.32.26,64 ms,43 ms,48 ms,51.67 ms,No
+lcma.gov.ly,6,,10.202.126.17,75 ms,57 ms,23 ms,51.67 ms,No
+lcma.gov.ly,7,,197.215.130.132,77 ms,65 ms,55 ms,65.67 ms,No
+lcma.gov.ly,8,,197.215.130.1,101 ms,99 ms,128 ms,109.33 ms,No
+lcma.gov.ly,9,,197.215.137.2,56 ms,90 ms,80 ms,75.33 ms,No
+lcma.gov.ly,10,,,*,*,*,,Yes
+lcma.gov.ly,11,,,*,*,*,,Yes
+lcma.gov.ly,12,,41.74.74.70,162 ms,74 ms,79 ms,105.00 ms,No
+lcma.gov.ly,13,,41.74.74.71,280 ms,79 ms,81 ms,146.67 ms,No
+lcma.gov.ly,14,,,*,*,*,,Yes
+lcma.gov.ly,15,,,*,*,*,,Yes
+lcma.gov.ly,16,,,*,*,*,,Yes
+lcma.gov.ly,17,ls47.server.ly,102.213.181.3,88 ms,69 ms,57 ms,71.33 ms,No
+lana.gov.ly,1,,172.20.10.1,3 ms,1 ms,1 ms,1.67 ms,No
+lana.gov.ly,2,,,*,*,*,,Yes
+lana.gov.ly,3,,10.202.61.9,49 ms,30 ms,39 ms,39.33 ms,No
+lana.gov.ly,4,,10.202.63.0,45 ms,51 ms,55 ms,50.33 ms,No
+lana.gov.ly,5,,156.38.32.26,327 ms,829 ms,439 ms,531.67 ms,No
+lana.gov.ly,6,,10.202.126.17,316 ms,251 ms,76 ms,214.33 ms,No
+lana.gov.ly,7,,197.215.130.132,357 ms,289 ms,235 ms,293.67 ms,No
+lana.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,57 ms,44 ms,51 ms,50.67 ms,No
+lana.gov.ly,9,,62.75.27.198,95 ms,87 ms,114 ms,98.67 ms,No
+lana.gov.ly,10,oteglobe-gw.hetzner.com,213.133.113.37,176 ms,239 ms,160 ms,191.67 ms,No
+lana.gov.ly,11,core5.fra.hetzner.com,213.239.224.222,111 ms,101 ms,129 ms,113.67 ms,No
+lana.gov.ly,12,core22.fsn1.hetzner.com,213.239.224.113,162 ms,161 ms,158 ms,160.33 ms,No
+lana.gov.ly,13,,,*,*,*,,Yes
+lana.gov.ly,14,spine3.cloud2.fsn1.hetzner.com,213.239.239.146,190 ms,154 ms,160 ms,168.00 ms,No
+lana.gov.ly,15,,,*,*,*,,Yes
+lana.gov.ly,16,11983.your-cloud.host,195.201.48.107,216 ms,159 ms,153 ms,176.00 ms,No
+lana.gov.ly,17,lana-vps.server.ly,5.75.232.210,184 ms,159 ms,154 ms,165.67 ms,No
+foreign.gov.ly,1,,172.20.10.1,24 ms,26 ms,27 ms,25.67 ms,No
+foreign.gov.ly,2,,,*,*,*,,Yes
+foreign.gov.ly,3,,10.202.61.9,46 ms,59 ms,63 ms,56.00 ms,No
+foreign.gov.ly,4,,10.202.63.0,46 ms,25 ms,83 ms,51.33 ms,No
+foreign.gov.ly,5,,156.38.32.26,76 ms,49 ms,78 ms,67.67 ms,No
+foreign.gov.ly,6,,10.202.126.17,41 ms,60 ms,48 ms,49.67 ms,No
+foreign.gov.ly,7,,197.215.130.132,86 ms,78 ms,80 ms,81.33 ms,No
+foreign.gov.ly,8,,197.215.130.1,103 ms,109 ms,89 ms,100.33 ms,No
+foreign.gov.ly,9,,197.215.136.4,108 ms,154 ms,83 ms,115.00 ms,No
+foreign.gov.ly,10,,,*,*,*,,Yes
+foreign.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,153 ms,154 ms,80 ms,129.00 ms,No
+foreign.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,121 ms,79 ms,104 ms,101.33 ms,No
+foreign.gov.ly,13,foreign.gov.ly,62.240.36.52,139 ms,153 ms,*,146.00 ms,Yes
+foreign.gov.ly,14,foreign.gov.ly,62.240.36.52,126 ms,*,134 ms,130.00 ms,Yes
+tadamon.gov.ly,1,,172.20.10.1,4 ms,22 ms,2 ms,9.33 ms,No
+tadamon.gov.ly,2,,,*,*,*,,Yes
+tadamon.gov.ly,3,,10.202.61.13,108 ms,52 ms,50 ms,70.00 ms,No
+tadamon.gov.ly,4,,10.202.63.2,54 ms,19 ms,29 ms,34.00 ms,No
+tadamon.gov.ly,5,,156.38.32.26,70 ms,57 ms,43 ms,56.67 ms,No
+tadamon.gov.ly,6,,10.202.126.17,75 ms,29 ms,35 ms,46.33 ms,No
+tadamon.gov.ly,7,,197.215.130.132,58 ms,83 ms,74 ms,71.67 ms,No
+tadamon.gov.ly,8,,197.215.130.1,101 ms,79 ms,79 ms,86.33 ms,No
+tadamon.gov.ly,9,,197.215.137.2,106 ms,74 ms,163 ms,114.33 ms,No
+tadamon.gov.ly,10,,,*,*,*,,Yes
+tadamon.gov.ly,11,,,*,*,*,,Yes
+tadamon.gov.ly,12,,41.74.74.70,92 ms,74 ms,80 ms,82.00 ms,No
+tadamon.gov.ly,13,,41.74.74.71,126 ms,80 ms,73 ms,93.00 ms,No
+tadamon.gov.ly,14,,,*,*,*,,Yes
+tadamon.gov.ly,15,,,*,*,*,,Yes
+tadamon.gov.ly,16,,,*,*,*,,Yes
+tadamon.gov.ly,17,ls47.server.ly,102.213.181.3,98 ms,76 ms,77 ms,83.67 ms,No
+youth.gov.ly,1,,172.20.10.1,5 ms,3 ms,2 ms,3.33 ms,No
+youth.gov.ly,2,,,*,*,*,,Yes
+youth.gov.ly,3,,10.202.61.13,67 ms,63 ms,80 ms,70.00 ms,No
+youth.gov.ly,4,,10.202.63.2,43 ms,22 ms,36 ms,33.67 ms,No
+youth.gov.ly,5,,156.38.32.26,51 ms,37 ms,40 ms,42.67 ms,No
+youth.gov.ly,6,,10.202.126.17,54 ms,35 ms,39 ms,42.67 ms,No
+youth.gov.ly,7,,197.215.130.132,91 ms,57 ms,104 ms,84.00 ms,No
+youth.gov.ly,8,,197.215.130.1,161 ms,153 ms,85 ms,133.00 ms,No
+youth.gov.ly,9,,197.215.137.2,122 ms,159 ms,80 ms,120.33 ms,No
+youth.gov.ly,10,,,*,*,*,,Yes
+youth.gov.ly,11,,,*,*,*,,Yes
+youth.gov.ly,12,,41.74.74.70,95 ms,160 ms,154 ms,136.33 ms,No
+youth.gov.ly,13,,41.74.74.71,95 ms,157 ms,151 ms,134.33 ms,No
+youth.gov.ly,14,,,*,*,*,,Yes
+youth.gov.ly,15,,,*,*,*,,Yes
+youth.gov.ly,16,,,*,*,*,,Yes
+youth.gov.ly,17,ls47.server.ly,102.213.181.3,171 ms,79 ms,79 ms,109.67 ms,No
+eacs.gov.ly,1,,172.20.10.1,4 ms,5 ms,33 ms,14.00 ms,No
+eacs.gov.ly,2,,,*,*,*,,Yes
+eacs.gov.ly,3,,10.202.61.13,55 ms,49 ms,50 ms,51.33 ms,No
+eacs.gov.ly,4,,10.202.63.2,63 ms,42 ms,49 ms,51.33 ms,No
+eacs.gov.ly,5,,156.38.32.26,65 ms,60 ms,28 ms,51.00 ms,No
+eacs.gov.ly,6,,10.202.126.17,54 ms,29 ms,29 ms,37.33 ms,No
+eacs.gov.ly,7,,197.215.130.132,87 ms,54 ms,138 ms,93.00 ms,No
+eacs.gov.ly,8,,197.215.130.1,120 ms,62 ms,54 ms,78.67 ms,No
+eacs.gov.ly,9,,197.215.137.2,110 ms,74 ms,80 ms,88.00 ms,No
+eacs.gov.ly,10,,,*,*,*,,Yes
+eacs.gov.ly,11,,,*,*,*,,Yes
+eacs.gov.ly,12,,41.74.74.70,181 ms,75 ms,154 ms,136.67 ms,No
+eacs.gov.ly,13,,41.74.74.71,170 ms,78 ms,160 ms,136.00 ms,No
+eacs.gov.ly,14,,,*,*,*,,Yes
+eacs.gov.ly,15,,,*,*,*,,Yes
+eacs.gov.ly,16,,,*,*,*,,Yes
+eacs.gov.ly,17,eacs.server.ly,102.213.181.157,166 ms,78 ms,55 ms,99.67 ms,No
+attaat.pm.gov.ly,1,,172.20.10.1,4 ms,1 ms,1 ms,2.00 ms,No
+attaat.pm.gov.ly,2,,,*,*,*,,Yes
+attaat.pm.gov.ly,3,,10.202.61.9,87 ms,50 ms,49 ms,62.00 ms,No
+attaat.pm.gov.ly,4,,10.202.63.0,68 ms,56 ms,52 ms,58.67 ms,No
+attaat.pm.gov.ly,5,,156.38.32.26,54 ms,49 ms,42 ms,48.33 ms,No
+attaat.pm.gov.ly,6,,10.202.126.17,81 ms,40 ms,48 ms,56.33 ms,No
+attaat.pm.gov.ly,7,,156.38.63.193,99 ms,55 ms,69 ms,74.33 ms,No
+attaat.pm.gov.ly,8,,10.202.55.36,93 ms,67 ms,82 ms,80.67 ms,No
+attaat.pm.gov.ly,9,,10.240.1.2,155 ms,75 ms,77 ms,102.33 ms,No
+attaat.pm.gov.ly,10,,,*,*,*,,Yes
+attaat.pm.gov.ly,11,,156.38.63.1,119 ms,154 ms,74 ms,115.67 ms,No
+attaat.pm.gov.ly,12,,156.38.61.134,111 ms,79 ms,70 ms,86.67 ms,No
+attaat.pm.gov.ly,13,,100.127.254.1,122 ms,79 ms,79 ms,93.33 ms,No
+attaat.pm.gov.ly,14,,,*,*,*,,Yes
+attaat.pm.gov.ly,15,,,*,*,*,,Yes
+attaat.pm.gov.ly,16,,,*,*,*,,Yes
+attaat.pm.gov.ly,17,,,*,*,*,,Yes
+attaat.pm.gov.ly,18,,,*,*,*,,Yes
+attaat.pm.gov.ly,19,,,*,*,*,,Yes
+attaat.pm.gov.ly,20,,,*,*,*,,Yes
+attaat.pm.gov.ly,21,,,*,*,*,,Yes
+attaat.pm.gov.ly,22,,,*,*,*,,Yes
+attaat.pm.gov.ly,23,,,*,*,*,,Yes
+attaat.pm.gov.ly,24,,,*,*,*,,Yes
+attaat.pm.gov.ly,25,,,*,*,*,,Yes
+attaat.pm.gov.ly,26,,,*,*,*,,Yes
+attaat.pm.gov.ly,27,,,*,*,*,,Yes
+attaat.pm.gov.ly,28,,,*,*,*,,Yes
+attaat.pm.gov.ly,29,,,*,*,*,,Yes
+attaat.pm.gov.ly,30,,,*,*,*,,Yes
+fidc.gov.ly,1,,172.20.10.1,3 ms,1 ms,2 ms,2.00 ms,No
+fidc.gov.ly,2,,,*,*,*,,Yes
+fidc.gov.ly,3,,10.202.61.9,60 ms,52 ms,79 ms,63.67 ms,No
+fidc.gov.ly,4,,10.202.63.0,109 ms,71 ms,67 ms,82.33 ms,No
+fidc.gov.ly,5,,156.38.32.26,50 ms,67 ms,56 ms,57.67 ms,No
+fidc.gov.ly,6,,10.202.126.17,67 ms,30 ms,48 ms,48.33 ms,No
+fidc.gov.ly,7,,197.215.130.132,91 ms,73 ms,31 ms,65.00 ms,No
+fidc.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,105 ms,58 ms,99 ms,87.33 ms,No
+fidc.gov.ly,9,,62.75.4.170,121 ms,158 ms,159 ms,146.00 ms,No
+fidc.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,131 ms,104 ms,99 ms,111.33 ms,No
+fidc.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,121 ms,*,162 ms,141.50 ms,Yes
+fidc.gov.ly,12,be3500.ccr42.ams03.atlas.cogentco.com,154.54.60.25,191 ms,153 ms,159 ms,167.67 ms,No
+fidc.gov.ly,13,be4357.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.62.249,192 ms,155 ms,158 ms,168.33 ms,No
+fidc.gov.ly,14,,149.29.2.58,161 ms,102 ms,136 ms,133.00 ms,No
+fidc.gov.ly,15,cloudproxy10053.sucuri.net,192.124.249.53,163 ms,153 ms,160 ms,158.67 ms,No
+www.projects.lgm.gov.ly,1,,172.20.10.1,1 ms,1 ms,1 ms,1.00 ms,No
+www.projects.lgm.gov.ly,2,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,3,,10.202.61.9,67 ms,38 ms,42 ms,49.00 ms,No
+www.projects.lgm.gov.ly,4,,10.202.63.0,85 ms,42 ms,48 ms,58.33 ms,No
+www.projects.lgm.gov.ly,5,,156.38.32.26,68 ms,28 ms,37 ms,44.33 ms,No
+www.projects.lgm.gov.ly,6,,10.202.126.17,84 ms,22 ms,34 ms,46.67 ms,No
+www.projects.lgm.gov.ly,7,,156.38.63.193,59 ms,38 ms,34 ms,43.67 ms,No
+www.projects.lgm.gov.ly,8,,10.202.55.42,157 ms,74 ms,79 ms,103.33 ms,No
+www.projects.lgm.gov.ly,9,,10.240.1.0,100 ms,74 ms,70 ms,81.33 ms,No
+www.projects.lgm.gov.ly,10,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,11,,156.38.63.1,116 ms,79 ms,84 ms,93.00 ms,No
+www.projects.lgm.gov.ly,12,,156.38.61.134,131 ms,73 ms,79 ms,94.33 ms,No
+www.projects.lgm.gov.ly,13,,100.127.254.1,101 ms,154 ms,81 ms,112.00 ms,No
+www.projects.lgm.gov.ly,14,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,15,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,16,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,17,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,18,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,19,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,20,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,21,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,22,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,23,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,24,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,25,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,26,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,27,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,28,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,29,,,*,*,*,,Yes
+www.projects.lgm.gov.ly,30,,,*,*,*,,Yes
+larmo.gov.ly,1,,172.20.10.1,2 ms,2 ms,3 ms,2.33 ms,No
+larmo.gov.ly,2,,,*,*,*,,Yes
+larmo.gov.ly,3,,10.202.61.13,60 ms,53 ms,53 ms,55.33 ms,No
+larmo.gov.ly,4,,10.202.63.2,71 ms,58 ms,31 ms,53.33 ms,No
+larmo.gov.ly,5,,156.38.32.26,70 ms,45 ms,57 ms,57.33 ms,No
+larmo.gov.ly,6,,10.202.126.17,24 ms,55 ms,21 ms,33.33 ms,No
+larmo.gov.ly,7,,197.215.130.132,48 ms,80 ms,54 ms,60.67 ms,No
+larmo.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,118 ms,73 ms,80 ms,90.33 ms,No
+larmo.gov.ly,9,,62.75.4.82,195 ms,154 ms,163 ms,170.67 ms,No
+larmo.gov.ly,10,adm-b3-link.ip.twelve99.net,62.115.175.132,242 ms,137 ms,159 ms,179.33 ms,No
+larmo.gov.ly,11,be1299.rcr22.ams05.atlas.cogentco.com,130.117.14.177,170 ms,*,*,170.00 ms,Yes
+larmo.gov.ly,12,be3499.ccr41.ams03.atlas.cogentco.com,154.54.60.21,160 ms,158 ms,159 ms,159.00 ms,No
+larmo.gov.ly,13,be4357.rcr71.b059546-0.ams03.atlas.cogentco.com,154.54.62.249,120 ms,192 ms,159 ms,157.00 ms,No
+larmo.gov.ly,14,,149.29.2.58,111 ms,157 ms,154 ms,140.67 ms,No
+larmo.gov.ly,15,cloudproxy10180.sucuri.net,192.124.249.180,188 ms,153 ms,100 ms,147.00 ms,No
+hajjaj.hajj.gov.ly,1,,172.20.10.1,3 ms,1 ms,1 ms,1.67 ms,No
+hajjaj.hajj.gov.ly,2,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,3,,10.202.61.13,66 ms,34 ms,117 ms,72.33 ms,No
+hajjaj.hajj.gov.ly,4,,10.202.63.2,27 ms,68 ms,26 ms,40.33 ms,No
+hajjaj.hajj.gov.ly,5,,156.38.32.26,34 ms,25 ms,31 ms,30.00 ms,No
+hajjaj.hajj.gov.ly,6,,10.202.126.17,65 ms,25 ms,32 ms,40.67 ms,No
+hajjaj.hajj.gov.ly,7,,156.38.63.195,100 ms,22 ms,29 ms,50.33 ms,No
+hajjaj.hajj.gov.ly,8,,10.202.55.40,155 ms,79 ms,73 ms,102.33 ms,No
+hajjaj.hajj.gov.ly,9,,10.240.1.0,87 ms,71 ms,90 ms,82.67 ms,No
+hajjaj.hajj.gov.ly,10,,156.38.63.30,122 ms,79 ms,158 ms,119.67 ms,No
+hajjaj.hajj.gov.ly,11,,156.38.60.29,112 ms,72 ms,79 ms,87.67 ms,No
+hajjaj.hajj.gov.ly,12,,100.127.255.2,130 ms,74 ms,78 ms,94.00 ms,No
+hajjaj.hajj.gov.ly,13,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,14,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,15,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,16,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,17,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,18,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,19,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,20,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,21,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,22,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,23,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,24,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,25,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,26,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,27,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,28,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,29,,,*,*,*,,Yes
+hajjaj.hajj.gov.ly,30,,,*,*,*,,Yes
+mhesr.gov.ly,1,,172.20.10.1,20 ms,20 ms,20 ms,20.00 ms,No
+mhesr.gov.ly,2,,,*,*,*,,Yes
+mhesr.gov.ly,3,,10.202.61.13,86 ms,69 ms,49 ms,68.00 ms,No
+mhesr.gov.ly,4,,10.202.63.2,52 ms,50 ms,57 ms,53.00 ms,No
+mhesr.gov.ly,5,,156.38.32.26,47 ms,46 ms,53 ms,48.67 ms,No
+mhesr.gov.ly,6,,10.202.126.17,144 ms,67 ms,64 ms,91.67 ms,No
+mhesr.gov.ly,7,,197.215.130.132,113 ms,79 ms,74 ms,88.67 ms,No
+mhesr.gov.ly,8,kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr,62.75.3.173,114 ms,73 ms,81 ms,89.33 ms,No
+mhesr.gov.ly,9,,62.75.27.206,127 ms,148 ms,161 ms,145.33 ms,No
+mhesr.gov.ly,10,oteglobe-gw.hetzner.com,213.133.113.37,210 ms,160 ms,159 ms,176.33 ms,No
+mhesr.gov.ly,11,core4.fra.hetzner.com,213.239.224.177,108 ms,161 ms,158 ms,142.33 ms,No
+mhesr.gov.ly,12,core21.fsn1.hetzner.com,213.239.224.105,125 ms,75 ms,164 ms,121.33 ms,No
+mhesr.gov.ly,13,ex9k1.dc15.fsn1.hetzner.com,213.239.252.133,102 ms,81 ms,95 ms,92.67 ms,No
+mhesr.gov.ly,14,ws04.server.ly,116.202.225.210,139 ms,148 ms,155 ms,147.33 ms,No
+form.mofa.gov.ly,1,,172.20.10.1,23 ms,11 ms,5 ms,13.00 ms,No
+form.mofa.gov.ly,2,,,*,*,*,,Yes
+form.mofa.gov.ly,3,,10.202.61.9,77 ms,40 ms,46 ms,54.33 ms,No
+form.mofa.gov.ly,4,,10.202.63.0,65 ms,52 ms,54 ms,57.00 ms,No
+form.mofa.gov.ly,5,,156.38.32.26,49 ms,30 ms,29 ms,36.00 ms,No
+form.mofa.gov.ly,6,,10.202.126.17,40 ms,18 ms,30 ms,29.33 ms,No
+form.mofa.gov.ly,7,,197.215.130.132,57 ms,49 ms,29 ms,45.00 ms,No
+form.mofa.gov.ly,8,,197.215.130.1,134 ms,74 ms,79 ms,95.67 ms,No
+form.mofa.gov.ly,9,,197.215.136.4,86 ms,52 ms,127 ms,88.33 ms,No
+form.mofa.gov.ly,10,,,*,*,*,,Yes
+form.mofa.gov.ly,11,62.68.40.49.static.ltt.ly,62.68.40.49,72 ms,58 ms,77 ms,69.00 ms,No
+form.mofa.gov.ly,12,62.68.40.50.static.ltt.ly,62.68.40.50,111 ms,74 ms,79 ms,88.00 ms,No
+form.mofa.gov.ly,13,vweb4.lttnet.net,62.240.36.58,116 ms,70 ms,79 ms,88.33 ms,No
+www.lpma.gov.ly,1,,172.20.10.1,3 ms,1 ms,2 ms,2.00 ms,No
+www.lpma.gov.ly,2,,,*,*,*,,Yes
+www.lpma.gov.ly,3,,10.202.61.13,47 ms,47 ms,21 ms,38.33 ms,No
+www.lpma.gov.ly,4,,10.202.63.2,64 ms,78 ms,28 ms,56.67 ms,No
+www.lpma.gov.ly,5,,156.38.32.26,33 ms,27 ms,68 ms,42.67 ms,No
+www.lpma.gov.ly,6,,10.202.126.17,105 ms,15 ms,58 ms,59.33 ms,No
+www.lpma.gov.ly,7,,197.215.130.132,42 ms,50 ms,78 ms,56.67 ms,No
+www.lpma.gov.ly,8,,197.215.130.1,108 ms,78 ms,79 ms,88.33 ms,No
+www.lpma.gov.ly,9,,197.215.137.2,114 ms,79 ms,78 ms,90.33 ms,No
+www.lpma.gov.ly,10,,,*,*,*,,Yes
+www.lpma.gov.ly,11,,,*,*,*,,Yes
+www.lpma.gov.ly,12,,41.74.74.70,156 ms,78 ms,74 ms,102.67 ms,No
+www.lpma.gov.ly,13,,41.74.74.71,104 ms,81 ms,77 ms,87.33 ms,No
+www.lpma.gov.ly,14,,,*,*,*,,Yes
+www.lpma.gov.ly,15,,,*,*,*,,Yes
+www.lpma.gov.ly,16,,,*,*,*,,Yes
+www.lpma.gov.ly,17,ls47.server.ly,102.213.181.3,156 ms,154 ms,82 ms,130.67 ms,No
+tameer.mhu.gov.ly,1,,172.20.10.1,3 ms,2 ms,2 ms,2.33 ms,No
+tameer.mhu.gov.ly,2,,,*,*,*,,Yes
+tameer.mhu.gov.ly,3,,10.202.61.13,88 ms,51 ms,48 ms,62.33 ms,No
+tameer.mhu.gov.ly,4,,10.202.63.2,33 ms,100 ms,57 ms,63.33 ms,No
+tameer.mhu.gov.ly,5,,156.38.32.26,99 ms,63 ms,74 ms,78.67 ms,No
+tameer.mhu.gov.ly,6,,10.202.126.17,47 ms,57 ms,53 ms,52.33 ms,No
+tameer.mhu.gov.ly,7,,197.215.130.132,114 ms,72 ms,80 ms,88.67 ms,No
+tameer.mhu.gov.ly,8,,197.215.130.1,98 ms,72 ms,164 ms,111.33 ms,No
+tameer.mhu.gov.ly,9,,197.215.137.2,125 ms,73 ms,79 ms,92.33 ms,No
+tameer.mhu.gov.ly,10,,,*,*,*,,Yes
+tameer.mhu.gov.ly,11,,,*,*,*,,Yes
+tameer.mhu.gov.ly,12,,41.74.74.70,148 ms,153 ms,160 ms,153.67 ms,No
+tameer.mhu.gov.ly,13,,41.74.74.71,155 ms,159 ms,79 ms,131.00 ms,No
+tameer.mhu.gov.ly,14,,,*,*,*,,Yes
+tameer.mhu.gov.ly,15,,,*,*,*,,Yes
+tameer.mhu.gov.ly,16,,,*,*,*,,Yes
+tameer.mhu.gov.ly,17,ls47.server.ly,102.213.181.3,131 ms,160 ms,153 ms,148.00 ms,No

@@ -1,0 +1,74 @@
+{
+    "columns": [
+        {
+            "name": "radio",
+            "type": "string",
+            "description": "Network type. One of the strings GSM, UMTS, LTE or CDMA."
+        },
+        {
+            "name": "mcc",
+            "type": "integer",
+            "description": "Mobile Country Code, for example 260 for Poland."
+        },
+        {
+            "name": "net",
+            "type": "integer",
+            "description": "For GSM, UMTS and LTE networks: Mobile Network Code (MNC). For CDMA: System IDentification number (SID)."
+        },
+        {
+            "name": "area",
+            "type": "integer",
+            "description": "For GSM/UMTS: Location Area Code (LAC). For LTE: Tracking Area Code (TAC). For CDMA: Network ID (NID)."
+        },
+        {
+            "name": "cell",
+            "type": "integer",
+            "description": "For GSM/LTE: Cell ID (CID). For UMTS: UTRAN Cell ID. For CDMA: Base station ID (BID)."
+        },
+        {
+            "name": "unit",
+            "type": "integer",
+            "description": "For UMTS: Primary Scrambling Code (PSC). For LTE: Physical Cell ID (PCI). Empty for GSM/CDMA."
+        },
+        {
+            "name": "lon",
+            "type": "double",
+            "description": "Longitude in degrees (-180.0 to 180.0). Average if changeable=1, exact GPS if 0."
+        },
+        {
+            "name": "lat",
+            "type": "double",
+            "description": "Latitude in degrees (-90.0 to 90.0). Average if changeable=1, exact GPS if 0."
+        },
+        {
+            "name": "range",
+            "type": "integer",
+            "description": "Estimate of cell range in meters."
+        },
+        {
+            "name": "samples",
+            "type": "integer",
+            "description": "Total number of measurements assigned to the cell tower."
+        },
+        {
+            "name": "changeable",
+            "type": "integer",
+            "description": "Coordinates type: 1 = calculated average, 0 = exact GPS position."
+        },
+        {
+            "name": "created",
+            "type": "integer",
+            "description": "First seen timestamp (seconds since 1970-01-01T00:00:00Z)."
+        },
+        {
+            "name": "updated",
+            "type": "integer",
+            "description": "Last update timestamp (seconds since 1970-01-01T00:00:00Z)."
+        },
+        {
+            "name": "averageSignal",
+            "type": "integer",
+            "description": "Average signal strength from measurements (dBm or TS 27.007 format)."
+        }
+    ]
+}

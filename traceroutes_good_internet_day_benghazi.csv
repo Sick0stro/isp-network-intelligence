@@ -1,0 +1,613 @@
+Domain,Traceroute Output
+csc.gov.ly,"
+Tracing route to csc.gov.ly [157.90.151.67]
+over a maximum of 30 hops:
+
+1     3 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    58 ms    16 ms    16 ms  10.202.61.9
+4    36 ms    16 ms   137 ms  10.202.60.204
+5    31 ms    19 ms    19 ms  156.38.32.26
+6    61 ms    38 ms    20 ms  10.202.126.17
+7    64 ms    61 ms    31 ms  197.215.130.132
+8    48 ms    40 ms    42 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9   152 ms   155 ms    81 ms  62.75.27.198
+10   114 ms    75 ms    80 ms  oteglobe-gw.hetzner.com [213.133.113.37]
+11   107 ms   155 ms    78 ms  core1.fra.hetzner.com [213.239.224.173]
+12   112 ms    78 ms   160 ms  core24.fsn1.hetzner.com [213.239.224.85]
+13     *        *        *     Request timed out.
+14   197 ms   154 ms    85 ms  spine5.cloud2.fsn1.hetzner.com [213.239.239.82]
+15     *        *        *     Request timed out.
+16   139 ms   183 ms   121 ms  19704.your-cloud.host [162.55.114.58]
+17   227 ms   192 ms   116 ms  gnu.server.ly [157.90.151.67]
+
+Trace complete."
+lgm.gov.ly,"
+Tracing route to lgm.gov.ly [156.38.56.44]
+over a maximum of 30 hops:
+
+1     3 ms     2 ms     2 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    33 ms    15 ms    18 ms  10.202.61.13
+4    58 ms    17 ms    17 ms  10.202.60.204
+5   130 ms    18 ms    28 ms  156.38.32.26
+6    79 ms    17 ms    29 ms  10.202.126.17
+7    91 ms    30 ms    21 ms  156.38.63.193
+8   151 ms    58 ms    53 ms  10.202.55.36
+9    60 ms    32 ms    52 ms  10.240.1.2
+10    79 ms    51 ms    41 ms  156.38.63.30
+11    74 ms    51 ms    59 ms  156.38.63.1
+12    61 ms    40 ms    59 ms  156.38.61.134
+13    40 ms    66 ms    46 ms  100.127.254.1
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+cbl.gov.ly,"
+Tracing route to cbl.gov.ly [104.18.23.187]
+over a maximum of 30 hops:
+
+1     2 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    59 ms    15 ms    15 ms  10.202.61.13
+4    69 ms    16 ms    17 ms  10.202.60.204
+5    43 ms    17 ms    18 ms  156.38.32.26
+6    66 ms    18 ms    20 ms  10.202.126.17
+7   111 ms    41 ms    34 ms  197.215.130.132
+8    85 ms    52 ms    38 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9    74 ms    44 ms    49 ms  172.68.60.2
+10   159 ms    49 ms    62 ms  104.18.23.187
+
+Trace complete."
+ejraat.gov.ly,"
+Tracing route to ejraat.gov.ly [136.243.24.150]
+over a maximum of 30 hops:
+
+1     3 ms     4 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    53 ms    51 ms    28 ms  10.202.61.9
+4   260 ms   192 ms    18 ms  10.202.60.204
+5    47 ms    16 ms    19 ms  156.38.32.26
+6    66 ms    20 ms    24 ms  10.202.126.17
+7    54 ms    43 ms    25 ms  197.215.130.132
+8    53 ms    37 ms    40 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9   102 ms    77 ms    80 ms  62.75.27.198
+10   116 ms   156 ms    78 ms  oteglobe-gw.hetzner.com [213.133.113.37]
+11   106 ms    78 ms    90 ms  core5.fra.hetzner.com [213.239.224.222]
+12   128 ms    79 ms    93 ms  core23.fsn1.hetzner.com [213.239.224.77]
+13   127 ms   151 ms    81 ms  ex9k1.dc12.fsn1.hetzner.com [213.239.254.98]
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+moe.gov.ly,"
+Tracing route to moe.gov.ly [102.213.181.3]
+over a maximum of 30 hops:
+
+1     5 ms    13 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    47 ms    15 ms    18 ms  10.202.61.9
+4    19 ms    18 ms    30 ms  10.202.60.204
+5    53 ms    23 ms    32 ms  156.38.32.26
+6    34 ms    41 ms    24 ms  10.202.126.17
+7   218 ms    34 ms    44 ms  197.215.130.132
+8    71 ms    64 ms    68 ms  197.215.130.1
+9    54 ms    53 ms    79 ms  197.215.137.2
+10     *        *        *     Request timed out.
+11     *        *        *     Request timed out.
+12    52 ms    50 ms    51 ms  41.74.74.70
+13    53 ms    54 ms    54 ms  41.74.74.71
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17    85 ms    94 ms    62 ms  ls47.server.ly [102.213.181.3]
+
+Trace complete."
+gnu.gov.ly,"
+Tracing route to gnu.gov.ly [192.124.249.184]
+over a maximum of 30 hops:
+
+1     3 ms     4 ms    10 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    26 ms    15 ms    15 ms  10.202.61.9
+4    21 ms    18 ms    16 ms  10.202.60.204
+5    51 ms    17 ms    18 ms  156.38.32.26
+6    28 ms    19 ms    20 ms  10.202.126.17
+7    32 ms    38 ms    31 ms  197.215.130.132
+8    54 ms    57 ms    35 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9    82 ms    75 ms    77 ms  62.75.6.106
+10    89 ms    79 ms    79 ms  adm-b3-link.ip.twelve99.net [62.115.175.132]
+11   144 ms   131 ms     *     be1299.rcr22.ams05.atlas.cogentco.com [130.117.14.177]
+12    87 ms    79 ms   146 ms  be3499.ccr41.ams03.atlas.cogentco.com [154.54.60.21]
+13    81 ms    86 ms   113 ms  be4356.rcr71.b059546-0.ams03.atlas.cogentco.com [154.54.59.253]
+14   128 ms   157 ms   150 ms  149.29.2.58
+15   124 ms    90 ms    90 ms  cloudproxy10184.sucuri.net [192.124.249.184]
+
+Trace complete."
+es.moi.gov.ly,"
+Tracing route to es.moi.gov.ly [156.38.58.17]
+over a maximum of 30 hops:
+
+1     3 ms     4 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    61 ms    16 ms    15 ms  10.202.61.9
+4    29 ms    21 ms    21 ms  10.202.60.204
+5    22 ms    26 ms    21 ms  156.38.32.26
+6    37 ms    24 ms    19 ms  10.202.126.17
+7    29 ms    32 ms    30 ms  156.38.63.195
+8   156 ms    60 ms    53 ms  10.202.55.36
+9    39 ms    48 ms    72 ms  10.240.1.0
+10    48 ms    44 ms    52 ms  156.38.63.30
+11    43 ms    50 ms    40 ms  156.38.60.29
+12    42 ms    54 ms    35 ms  100.127.255.2
+13     *        *        *     Request timed out.
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+moi.gov.ly,"
+Tracing route to moi.gov.ly [156.38.58.10]
+over a maximum of 30 hops:
+
+1    10 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3     *      228 ms    14 ms  10.202.61.13
+4    21 ms    17 ms    17 ms  10.202.60.204
+5    21 ms    24 ms    29 ms  156.38.32.26
+6    48 ms    23 ms    29 ms  10.202.126.17
+7    33 ms    28 ms    21 ms  156.38.63.195
+8    59 ms    67 ms    42 ms  10.202.55.38
+9    41 ms    47 ms    48 ms  10.240.1.0
+10   108 ms     *       52 ms  156.38.63.30
+11    51 ms    58 ms    40 ms  156.38.60.29
+12     *      597 ms    69 ms  100.127.255.2
+13     *        *        *     Request timed out.
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+mof.gov.ly,"
+Tracing route to mof.gov.ly [102.213.181.3]
+over a maximum of 30 hops:
+
+1     4 ms     4 ms     4 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    40 ms    14 ms    14 ms  10.202.61.9
+4    40 ms    16 ms    16 ms  10.202.60.204
+5    47 ms    20 ms    19 ms  156.38.32.26
+6    71 ms    20 ms    18 ms  10.202.126.17
+7    81 ms    26 ms    27 ms  197.215.130.132
+8   143 ms    69 ms   129 ms  197.215.130.1
+9    98 ms    56 ms    59 ms  197.215.137.2
+10     *        *        *     Request timed out.
+11     *        *        *     Request timed out.
+12    67 ms    86 ms    63 ms  41.74.74.70
+13   134 ms    79 ms   160 ms  41.74.74.71
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *      119 ms    78 ms  ls47.server.ly [102.213.181.3]
+
+Trace complete."
+www.gia.gov.ly,"
+Tracing route to www.gia.gov.ly [192.124.249.80]
+over a maximum of 30 hops:
+
+1     4 ms     2 ms     4 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    27 ms    19 ms    49 ms  10.202.61.9
+4    73 ms    18 ms    17 ms  10.202.60.204
+5     *       65 ms    16 ms  156.38.32.26
+6    52 ms    18 ms    19 ms  10.202.126.17
+7   164 ms    28 ms    30 ms  197.215.130.132
+8    96 ms    60 ms    58 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9   309 ms   134 ms   178 ms  62.75.4.82
+10   155 ms   209 ms   111 ms  adm-b3-link.ip.twelve99.net [62.115.175.132]
+11     *     1068 ms    95 ms  be1299.rcr22.ams05.atlas.cogentco.com [130.117.14.177]
+12   185 ms   162 ms   157 ms  be3499.ccr41.ams03.atlas.cogentco.com [154.54.60.21]
+13   189 ms   159 ms   158 ms  be4357.rcr71.b059546-0.ams03.atlas.cogentco.com [154.54.62.249]
+14   104 ms   158 ms   159 ms  149.29.2.58
+15   110 ms   158 ms   158 ms  cloudproxy10080.sucuri.net [192.124.249.80]
+
+Trace complete."
+nec.gov.ly,"
+Tracing route to nec.gov.ly [156.38.58.2]
+over a maximum of 30 hops:
+
+1     6 ms     2 ms     2 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3  1307 ms    20 ms    33 ms  10.202.61.13
+4    80 ms    17 ms    17 ms  10.202.60.204
+5    71 ms    17 ms    18 ms  156.38.32.26
+6    72 ms    36 ms    42 ms  10.202.126.17
+7    72 ms    25 ms    28 ms  156.38.63.195
+8   138 ms    79 ms    77 ms  10.202.55.42
+9    67 ms    64 ms    44 ms  10.240.1.2
+10    91 ms    60 ms    63 ms  156.38.63.30
+11    80 ms    40 ms    58 ms  156.38.60.29
+12    89 ms    65 ms    54 ms  100.127.255.2
+13     *        *        *     Request timed out.
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+www.nid.gov.ly,"
+Tracing route to nid.gov.ly [62.240.36.36]
+over a maximum of 30 hops:
+
+1     3 ms     2 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    70 ms    15 ms    15 ms  10.202.61.13
+4    62 ms    18 ms    18 ms  10.202.60.204
+5    56 ms    18 ms    18 ms  156.38.32.26
+6    73 ms    18 ms    17 ms  10.202.126.17
+7    77 ms    56 ms   162 ms  197.215.130.132
+8   449 ms    99 ms    60 ms  197.215.130.1
+9   135 ms    73 ms    50 ms  197.215.136.4
+10     *        *        *     Request timed out.
+11    79 ms    51 ms    52 ms  62.68.40.49.static.ltt.ly [62.68.40.49]
+12    66 ms    67 ms    72 ms  62.68.40.50.static.ltt.ly [62.68.40.50]
+13    95 ms    72 ms    56 ms  vweb7.lttnet.net [62.240.36.36]
+
+Trace complete."
+evisa.gov.ly,"
+Tracing route to evisa.gov.ly [156.38.58.61]
+over a maximum of 30 hops:
+
+1     6 ms     8 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    84 ms    30 ms    16 ms  10.202.61.9
+4    80 ms    17 ms    17 ms  10.202.60.204
+5    61 ms    19 ms    18 ms  156.38.32.26
+6    75 ms    19 ms    19 ms  10.202.126.17
+7    73 ms    25 ms    20 ms  156.38.63.193
+8   141 ms    79 ms    63 ms  10.202.55.36
+9    88 ms    52 ms    62 ms  10.240.1.0
+10    98 ms    48 ms    65 ms  156.38.63.30
+11    40 ms    44 ms    43 ms  156.38.60.29
+12    92 ms    48 ms    45 ms  100.127.255.2
+13    55 ms    55 ms    68 ms  156.38.58.61
+
+Trace complete."
+labour.gov.ly,"
+Tracing route to labour.gov.ly [62.240.36.36]
+over a maximum of 30 hops:
+
+1     3 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    80 ms    17 ms    14 ms  10.202.61.13
+4    17 ms    17 ms    17 ms  10.202.60.204
+5   101 ms    29 ms    28 ms  156.38.32.26
+6    34 ms    20 ms    20 ms  10.202.126.17
+7    44 ms    26 ms    30 ms  197.215.130.132
+8   194 ms   124 ms    80 ms  197.215.130.1
+9   117 ms    67 ms    90 ms  197.215.136.4
+10     *        *        *     Request timed out.
+11    89 ms    79 ms    64 ms  62.68.40.49.static.ltt.ly [62.68.40.49]
+12   103 ms    61 ms    60 ms  62.68.40.50.static.ltt.ly [62.68.40.50]
+13   120 ms    78 ms    64 ms  vweb7.lttnet.net [62.240.36.36]
+
+Trace complete."
+www.cim.gov.ly,"
+Tracing route to cim.gov.ly [165.16.76.119]
+over a maximum of 30 hops:
+
+1     4 ms     2 ms     4 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    31 ms    15 ms    15 ms  10.202.61.13
+4    34 ms    28 ms    24 ms  10.202.60.204
+5    33 ms    18 ms    17 ms  156.38.32.26
+6    65 ms    25 ms    19 ms  10.202.126.17
+7   159 ms    46 ms    25 ms  197.215.130.132
+8   132 ms    50 ms    54 ms  197.215.130.1
+9   116 ms    81 ms    59 ms  197.215.137.2
+10    84 ms    62 ms    58 ms  197.215.149.235
+11     *        *        *     Request timed out.
+12     *        *        *     Request timed out.
+13     *        *        *     Request timed out.
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+hajjaj.hajj.gov.ly,"
+Tracing route to hajjaj.hajj.gov.ly [156.38.58.45]
+over a maximum of 30 hops:
+
+1     3 ms     4 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    58 ms    17 ms    15 ms  10.202.61.9
+4    67 ms    19 ms    18 ms  10.202.60.204
+5    58 ms    18 ms    20 ms  156.38.32.26
+6    45 ms    36 ms    18 ms  10.202.126.17
+7    80 ms    33 ms    22 ms  156.38.63.193
+8    52 ms    52 ms    65 ms  10.202.55.36
+9   109 ms    79 ms    57 ms  10.240.1.2
+10    93 ms    57 ms    57 ms  156.38.63.30
+11    77 ms    61 ms    57 ms  156.38.60.29
+12    95 ms    53 ms    66 ms  100.127.255.2
+13     *        *        *     Request timed out.
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *        *        *     Request timed out.
+26     *        *        *     Request timed out.
+27     *        *        *     Request timed out.
+28     *        *        *     Request timed out.
+29     *        *        *     Request timed out.
+30     *        *        *     Request timed out.
+
+Trace complete."
+fiu.gov.ly,"
+Tracing route to fiu.gov.ly [172.67.72.226]
+over a maximum of 30 hops:
+
+1     8 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    69 ms    42 ms    15 ms  10.202.61.9
+4    56 ms    17 ms    18 ms  10.202.60.204
+5    47 ms    18 ms    20 ms  156.38.32.26
+6    42 ms    18 ms    19 ms  10.202.126.17
+7    76 ms    56 ms    27 ms  197.215.130.132
+8    88 ms    50 ms    32 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9   147 ms    56 ms    53 ms  172.68.60.2
+10    59 ms    36 ms    35 ms  172.67.72.226
+
+Trace complete."
+portal.audit.gov.ly,"
+Tracing route to portal.audit.gov.ly [102.213.183.95]
+over a maximum of 30 hops:
+
+1     3 ms     6 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    68 ms    17 ms    17 ms  10.202.61.9
+4    74 ms    17 ms    18 ms  10.202.60.204
+5    67 ms    21 ms    20 ms  156.38.32.26
+6   172 ms    67 ms    50 ms  10.202.126.17
+7    68 ms    56 ms    52 ms  197.215.130.132
+8    93 ms    70 ms    79 ms  197.215.130.1
+9    99 ms    96 ms    63 ms  197.215.137.2
+10     *        *        *     Request timed out.
+11     *        *        *     Request timed out.
+12    87 ms    56 ms    59 ms  41.74.74.70
+13   147 ms    81 ms    61 ms  41.74.74.71
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17   100 ms    88 ms    55 ms  102.213.183.95.your-server.ly [102.213.183.95]
+
+Trace complete."
+foreign.gov.ly,"
+Tracing route to foreign.gov.ly [62.240.36.52]
+over a maximum of 30 hops:
+
+1     2 ms     2 ms     2 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    70 ms    15 ms    16 ms  10.202.61.13
+4    77 ms    18 ms    17 ms  10.202.60.204
+5    56 ms    18 ms    19 ms  156.38.32.26
+6    78 ms    20 ms    19 ms  10.202.126.17
+7    78 ms    26 ms    25 ms  197.215.130.132
+8    96 ms    58 ms    59 ms  197.215.130.1
+9   129 ms    72 ms    75 ms  197.215.136.4
+10     *        *        *     Request timed out.
+11   115 ms    68 ms    59 ms  62.68.40.49.static.ltt.ly [62.68.40.49]
+12   154 ms    77 ms    81 ms  62.68.40.50.static.ltt.ly [62.68.40.50]
+13   113 ms    60 ms    89 ms  foreign.gov.ly [62.240.36.52]
+
+Trace complete."
+cms.pm.gov.ly,"
+Tracing route to cms.pm.gov.ly [62.240.36.37]
+over a maximum of 30 hops:
+
+1     3 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    52 ms    15 ms    15 ms  10.202.61.9
+4   152 ms    20 ms    27 ms  10.202.60.204
+5    41 ms    27 ms    20 ms  156.38.32.26
+6    27 ms    18 ms    27 ms  10.202.126.17
+7   165 ms    35 ms   109 ms  197.215.130.132
+8    82 ms    73 ms    80 ms  197.215.130.1
+9    88 ms    51 ms    67 ms  197.215.136.4
+10     *        *        *     Request timed out.
+11   170 ms    54 ms    58 ms  62.68.40.49.static.ltt.ly [62.68.40.49]
+12   116 ms    64 ms    59 ms  62.68.40.50.static.ltt.ly [62.68.40.50]
+13    90 ms    59 ms    61 ms  pm.gov.ly [62.240.36.37]
+
+Trace complete."
+ogm.gov.ly,"
+Tracing route to ogm.gov.ly [62.240.36.45]
+over a maximum of 30 hops:
+
+1     2 ms     2 ms     2 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    52 ms    15 ms    15 ms  10.202.61.9
+4    45 ms    17 ms    15 ms  10.202.60.204
+5    46 ms    29 ms    19 ms  156.38.32.26
+6    76 ms    18 ms    17 ms  10.202.126.17
+7    76 ms    28 ms    26 ms  197.215.130.132
+8   217 ms   109 ms    52 ms  197.215.130.1
+9    93 ms   220 ms    79 ms  197.215.136.4
+10     *        *        *     Request timed out.
+11    83 ms    61 ms    81 ms  62.68.40.49.static.ltt.ly [62.68.40.49]
+12    82 ms    58 ms    59 ms  62.68.40.50.static.ltt.ly [62.68.40.50]
+13    84 ms    65 ms    59 ms  vweb10.lttnet.net [62.240.36.45]
+
+Trace complete."
+supremecourt.gov.ly,"
+Tracing route to supremecourt.gov.ly [192.124.249.120]
+over a maximum of 30 hops:
+
+1     3 ms     3 ms     2 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    51 ms    16 ms    16 ms  10.202.61.9
+4    55 ms    19 ms    18 ms  10.202.60.204
+5    68 ms    18 ms    19 ms  156.38.32.26
+6    86 ms    46 ms    23 ms  10.202.126.17
+7    53 ms    28 ms    61 ms  197.215.130.132
+8   135 ms    55 ms    59 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9   108 ms   151 ms   160 ms  62.75.6.106
+10   179 ms   165 ms   151 ms  adm-b3-link.ip.twelve99.net [62.115.175.132]
+11     *        *      132 ms  be1299.rcr22.ams05.atlas.cogentco.com [130.117.14.177]
+12    97 ms   137 ms   158 ms  be3500.ccr42.ams03.atlas.cogentco.com [154.54.60.25]
+13   176 ms   144 ms   103 ms  be4357.rcr71.b059546-0.ams03.atlas.cogentco.com [154.54.62.249]
+14   103 ms   158 ms   160 ms  149.29.2.58
+15   176 ms    87 ms   159 ms  cloudproxy10120.sucuri.net [192.124.249.120]
+
+Trace complete."
+ssf.gov.ly,"
+Tracing route to ssf.gov.ly [192.124.249.114]
+over a maximum of 30 hops:
+
+1     2 ms     2 ms     2 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    50 ms    20 ms    14 ms  10.202.61.9
+4    62 ms    17 ms    17 ms  10.202.60.204
+5    56 ms    20 ms    18 ms  156.38.32.26
+6    19 ms    17 ms    17 ms  10.202.126.17
+7    47 ms    27 ms    34 ms  197.215.130.132
+8    90 ms    34 ms    28 ms  kolasr02-Ten-0-1-0-3-0.ath.OTEGlobe.gr [62.75.3.173]
+9   144 ms   157 ms   158 ms  62.75.4.170
+10   169 ms   153 ms   159 ms  adm-b3-link.ip.twelve99.net [62.115.175.132]
+11     *      153 ms   159 ms  be1299.rcr22.ams05.atlas.cogentco.com [130.117.14.177]
+12   186 ms   158 ms   158 ms  be3500.ccr42.ams03.atlas.cogentco.com [154.54.60.25]
+13   193 ms   161 ms   159 ms  be4356.rcr71.b059546-0.ams03.atlas.cogentco.com [154.54.59.253]
+14   263 ms   148 ms    89 ms  149.29.2.58
+15   123 ms   160 ms   103 ms  cloudproxy10114.sucuri.net [192.124.249.114]
+
+Trace complete."
+sis.moe.gov.ly,"
+Tracing route to sis.moe.gov.ly [102.213.180.4]
+over a maximum of 30 hops:
+
+1     3 ms     3 ms     3 ms  192.168.187.77
+2     *        *        *     Request timed out.
+3    57 ms    17 ms    15 ms  10.202.61.9
+4   241 ms    98 ms    33 ms  10.202.60.204
+5    64 ms    20 ms    20 ms  156.38.32.26
+6    48 ms    20 ms    22 ms  10.202.126.17
+7    28 ms    30 ms    29 ms  197.215.130.132
+8   122 ms    77 ms    81 ms  197.215.130.1
+9   118 ms    77 ms    66 ms  197.215.137.2
+10     *        *        *     Request timed out.
+11     *        *        *     Request timed out.
+12   152 ms    61 ms    97 ms  41.74.74.70
+13   146 ms    76 ms    82 ms  41.74.74.71
+14     *        *        *     Request timed out.
+15     *        *        *     Request timed out.
+16     *        *        *     Request timed out.
+17     *        *        *     Request timed out.
+18     *        *        *     Request timed out.
+19     *        *        *     Request timed out.
+20     *        *        *     Request timed out.
+21     *        *        *     Request timed out.
+22     *        *        *     Request timed out.
+23     *        *        *     Request timed out.
+24     *        *        *     Request timed out.
+25     *     192.168.187.77  reports: Destination net unreachable.
+
+Trace complete."
+foreign.gov.ly,"
+Tracing route to foreign.gov.ly [62.240.36.52]
+over a maximum of 30 hops:
+
+1  192.168.187.77  reports: Destination net unreachable.
+
+Trace complete."
